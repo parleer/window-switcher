@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quiet in the menu bar · Window Switcher</title>
+<meta name="description" content="Window Switcher sits in the menu bar and does nothing until you press its shortcut. No keyboard monitoring, no polling, no telemetry, and updates it never installs by itself.">
+<meta property="og:title" content="Quiet in the menu bar · Window Switcher">
+<meta property="og:description" content="Window Switcher sits in the menu bar and does nothing until you press its shortcut. No keyboard monitoring, no polling, no telemetry, and updates it never installs by itself.">
+<link rel="icon" href="../../images/icon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Instrument+Sans:wght@400..700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body class="">
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="nav-in">
+    <a class="brand" href="../../">
+      <img src="../../images/icon.png" alt="" width="28" height="28">
+      <span>Window Switcher</span>
+    </a>
+    <a class="btn btn-sm" href="../../#get">Download</a>
+  </div>
+</header>
+
+<main id="main">
+
+
+<section class="fhero">
+  <div class="wrap">
+    <p class="crumbs"><a href="../">Features</a> / Quiet in the menu bar</p>
+    <span class="eyebrow">Quiet in the menu bar</span>
+    <h1>Nothing runs until you press <kbd>⌥</kbd> <kbd>Tab</kbd>.</h1>
+    <p class="lede">It registers one shortcut with macOS and waits. No keyboard monitoring, no timers checking your windows, no telemetry.</p>
+    <p class="speed-note">● No Input Monitoring. No Screen Recording</p>
+  </div>
+</section>
+
+<section class="band tint">
+  <div class="wrap">
+    <div class="media-wrap"><figure class="media kind-screenshot " style="aspect-ratio:16 / 9"><img src="../../images/media/quiet-menu.jpg" alt="The Window Switcher menu open in the macOS menu bar" loading="lazy"><span class="draft-badge">AI draft · replace</span></figure></div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <span class="eyebrow">Between uses</span>
+        <h2>macOS wakes it when you press the shortcut.</h2>
+        <p class="lede">The shortcut is a standard system hotkey, so macOS tells Window Switcher when you press it. Until then the app does nothing.</p>
+        <ul class="checks">
+          <li><strong>No keyboard monitoring.</strong> It only sees keys while the switcher is open, and only to pick what to switch to.</li>
+          <li><strong>No polling.</strong> It looks up your windows when you open it, not on a timer.</li>
+          <li><strong>No telemetry.</strong> Your settings stay in the app's preferences on your Mac.</li>
+        </ul>
+      </div>
+      <div class="media-wrap"><figure class="media kind-screenshot " style="aspect-ratio:4 / 3"><img src="../../images/media/quiet-permissions.jpg" alt="Settings, Permissions tab, showing Accessibility and what isn&#x27;t needed" loading="lazy"><span class="draft-badge">AI draft · replace</span></figure></div>
+    </div>
+
+    <div class="split flip">
+      <div>
+        <span class="eyebrow">Out of the way</span>
+        <h2>You can hide the icon.</h2>
+        <p class="lede">Once your keys are set you'll rarely need the menu. Hide the icon and the shortcut still works.</p>
+        <ul class="checks">
+          <li><strong>Getting back to Settings:</strong> open Window Switcher again from Applications or Spotlight.</li>
+          <li><strong>Launch at login</strong> so it's there after a restart. Off by default.</li>
+          <li><strong>Permissions.</strong> Accessibility to list and switch windows; without it you still see and switch apps. Automation only if you turn on <a href="../tabs/">tabs</a>.</li>
+        </ul>
+      </div>
+      <div class="media-wrap"><figure class="media kind-screenshot " style="aspect-ratio:4 / 3"><img src="../../images/media/quiet-general.jpg" alt="Settings, General tab, with Show icon in menu bar and Launch at login" loading="lazy"><span class="draft-badge">AI draft · replace</span></figure></div>
+    </div>
+
+    <div class="split">
+      <div>
+        <span class="eyebrow">Updates</span>
+        <h2>It tells you about updates. It doesn't install them.</h2>
+        <p class="lede">Once a day it asks GitHub whether there's a newer release. If there is, the menu offers it. Nothing is downloaded until you click, and nothing installs itself. An app holding Accessibility shouldn't also be running code it fetched on its own.</p>
+        <ul class="checks">
+          <li><strong>The download opens in your browser.</strong> Replace the app in Applications and reopen it.</li>
+          <li><strong>Your shortcuts and settings are kept.</strong> Nothing to set up again.</li>
+          <li><strong>Turn the check off</strong> in Settings → Updates. Then it never contacts GitHub on its own.</li>
+        </ul>
+      </div>
+      <div class="media-wrap"><figure class="media kind-screenshot " style="aspect-ratio:4 / 3"><img src="../../images/media/quiet-update.jpg" alt="The menu bar menu offering an update to download" loading="lazy"><span class="draft-badge">AI draft · replace</span></figure></div>
+    </div>
+  </div>
+</section>
+
+<section class="band tint">
+  <div class="wrap narrow">
+    <div class="head">
+      <span class="eyebrow">Settings</span>
+      <h2>In Settings → General and Settings → Updates.</h2>
+    </div>
+    <div class="settings-list">
+      <div><div><b>Show icon in menu bar</b><span>Turn off to hide the icon. The shortcut keeps working.</span></div><em>On</em></div>
+      <div><div><b>Launch at login</b><span>Start Window Switcher when you log in.</span></div><em>Off</em></div>
+      <div><div><b>Check for updates automatically</b><span>Ask GitHub once a day whether a newer release exists. In Settings → Updates.</span></div><em>On</em></div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap narrow">
+    <div class="head">
+      <span class="eyebrow">FAQ</span>
+      <h2>Questions.</h2>
+    </div>
+    <div class="faq">
+      <details><summary>Does it watch what I type?</summary><p>No. It only sees keys while the switcher is open, and only to pick what to switch to. It never records keystrokes and doesn't need Input Monitoring.</p></details>
+      <details><summary>Does it read what's on my screen?</summary><p>No. It lists windows by their titles and doesn't need Screen Recording. With tabs on, it also reads tab titles and addresses, only when you open the switcher.</p></details>
+      <details><summary>What does it send over the internet?</summary><p>Only the daily update check, which asks GitHub for the latest release. Nothing else is sent. You can turn it off under Settings → Updates.</p></details>
+      <details><summary>I hid the icon. How do I get to Settings?</summary><p>Open Window Switcher again from Applications or Spotlight, and Settings opens.</p></details>
+      <details><summary>Does it need an account?</summary><p>No. There's no account and no sign-in. It's a free download.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="band tint">
+  <div class="wrap">
+    <nav class="pager" aria-label="More features">
+      <a href="../instant/"><small>← Previous</small>Instant open</a>
+      <a href="../every-space/"><small>Next →</small>Every Space</a>
+    </nav>
+  </div>
+</section>
+
+<section class="cta" id="get">
+  <div class="wrap narrow center">
+    <h2>Try it on your own windows.</h2>
+    <p class="lede">It's free. Install it, press <kbd>⌥</kbd> <kbd>Tab</kbd>, and see every window you've got.</p>
+    <a class="btn btn-lg" id="download" href="https://github.com/parleer/window-switcher/releases/latest" data-fallback="https://github.com/parleer/window-switcher/releases/latest">Download Window Switcher for Mac</a>
+    <p class="meta" id="meta">macOS 13 Ventura or later · Apple silicon and Intel</p>
+  </div>
+</section>
+
+
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <div class="foot-brand">
+      <a class="brand" href="../../">
+        <img src="../../images/icon.png" alt="" width="28" height="28">
+        <span>Window Switcher</span>
+      </a>
+      <p>A free, keyboard-first window switcher for the Mac. Every window on every desktop, one or two keys away.</p>
+    </div>
+    <div class="foot-cols">
+      <div>
+        <h4>Window Switcher</h4>
+        <a href="../../#why">Why it exists</a>
+        <a href="https://github.com/parleer/window-switcher/releases">Release notes</a>
+        <a href="../../#get">Download</a>
+      </div>
+    </div>
+  </div>
+  <div class="foot-fine">
+    <p>Made by <a href="https://flyinghippo.com">Flying Hippo</a>. Free for macOS 13 Ventura or later, on Apple silicon and Intel. Signed and notarized by Apple. Not affiliated with Apple or Google; macOS and Chrome are their trademarks.</p>
+  </div>
+</footer>
+
+
+<script src="../../download.js"></script>
+<script src="../../site.js"></script>
+</body>
+</html>

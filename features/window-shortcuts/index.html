@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A window's own key · Window Switcher</title>
+<meta name="description" content="Give the window you always come back to a key of its own. Press Option-Tab and that one key, and you&#x27;re in it, on whichever desktop it&#x27;s on.">
+<meta property="og:title" content="A window's own key · Window Switcher">
+<meta property="og:description" content="Give the window you always come back to a key of its own. Press Option-Tab and that one key, and you&#x27;re in it, on whichever desktop it&#x27;s on.">
+<link rel="icon" href="../../images/icon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Instrument+Sans:wght@400..700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body class="">
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="nav-in">
+    <a class="brand" href="../../">
+      <img src="../../images/icon.png" alt="" width="28" height="28">
+      <span>Window Switcher</span>
+    </a>
+    <a class="btn btn-sm" href="../../#get">Download</a>
+  </div>
+</header>
+
+<main id="main">
+
+
+<section class="fhero">
+  <div class="wrap">
+    <p class="crumbs"><a href="../">Features</a> / A window's own key</p>
+    <span class="eyebrow">A window's own key</span>
+    <h1>Give a window a key of its own.</h1>
+    <p class="lede">Some windows you visit fifty times a day: the dev server, the staging dashboard, the team channel. Give one its own key and it's <kbd>⌥</kbd> <kbd>Tab</kbd> <kbd>D</kbd>, no app key first.</p>
+    <p class="speed-note">● Matched by title, so it survives the window closing and reopening</p>
+  </div>
+</section>
+
+<section class="band tint">
+  <div class="wrap">
+    <div class="sw-desk short">
+      <div class="sw-panel">
+        <div class="sw-cols">
+          <div class="sw-col">
+            <div class="sw-group">
+              <div class="sw-app"><i class="sw-icon i1">C</i><span>Code</span><span class="sw-keys"><b>C</b></span></div>
+              <div class="sw-win"><span>checkout.ts — web</span><span class="sw-keys"><b>C</b><b>A</b></span></div>
+              <div class="sw-win"><span>README.md — docs</span><span class="sw-keys"><b>C</b><b>B</b></span></div>
+            </div>
+            <div class="sw-group">
+              <div class="sw-app"><i class="sw-icon i3">G</i><span>Google Chrome</span><span class="sw-keys"><b>G</b></span></div>
+              <div class="sw-win"><span>Staging dashboard</span><span class="sw-keys"><b>1</b></span></div>
+              <div class="sw-win"><span>Pull request #412</span><span class="sw-keys"><b>G</b><b>B</b></span></div>
+            </div>
+          </div>
+          <div class="sw-col">
+            <div class="sw-group">
+              <div class="sw-app"><i class="sw-icon i4">S</i><span>Slack</span><span class="sw-keys"><b>S</b></span></div>
+              <div class="sw-win"><span>#launch</span></div>
+            </div>
+            <div class="sw-group">
+              <div class="sw-app"><i class="sw-icon i2">&gt;_</i><span>Terminal</span><span class="sw-keys"><b>T</b></span></div>
+              <div class="sw-win"><span>api — zsh</span><span class="sw-keys"><b>T</b><b>A</b></span></div>
+              <div class="sw-win sel"><span>server — npm run dev</span><i class="sw-space" title="On another desktop">⧉</i><span class="sw-keys"><b>D</b></span></div>
+              <div class="sw-win"><span>logs — tail -f</span><i class="sw-space" title="On another desktop">⧉</i><span class="sw-keys"><b>T</b><b>C</b></span></div>
+            </div>
+          </div>
+        </div>
+        <div class="sw-hint">Press a shortcut · arrow keys or mouse to choose, ↩ to switch · esc close</div>
+      </div>
+    </div>
+    <p class="meta center">The server window has its own key, <kbd>D</kbd>, and the staging dashboard has <kbd>1</kbd>. Every other window works the way it always does.</p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <span class="eyebrow">How to set one</span>
+        <h2>Pick the window from a list.</h2>
+        <p class="lede">In Settings → Shortcuts, click Add Window…. You get every open window, grouped by app. Click one.</p>
+        <ul class="checks">
+          <li><strong>It gets a key straight away</strong>: the first free letter of its title. Click the key to change it.</li>
+          <li><strong>Its app is added too</strong>, if it doesn't have a key of yours yet.</li>
+          <li><strong>It's listed under its app</strong> in Settings.</li>
+        </ul>
+      </div>
+      <div class="media-wrap"><figure class="media kind-screenshot " style="aspect-ratio:4 / 3"><img src="../../images/media/window-shortcuts-choose.jpg" alt="The Choose a window list in Settings, with open windows grouped under Code, Google Chrome and Terminal" loading="lazy"><span class="draft-badge">AI draft · replace</span></figure></div>
+    </div>
+
+    <div class="split flip">
+      <div>
+        <span class="eyebrow">Found by its title</span>
+        <h2>Trim the title to the part that doesn't change.</h2>
+        <p class="lede">A window shortcut goes to the window whose title contains your text, ignoring case. Cut "server — npm run dev — 80×24" down to "server" and the key finds that window whenever it's open.</p>
+        <ul class="checks">
+          <li><strong>Survives restarts.</strong> Quit Terminal, start the server again tomorrow, and <kbd>D</kbd> still goes there.</li>
+          <li><strong>Any desktop.</strong> If the window is on another desktop or in full screen, macOS takes you there.</li>
+          <li><strong>One window per key.</strong> If several titles match, the first one listed gets it. With tabs listed, it's the window's active tab.</li>
+        </ul>
+      </div>
+      <div class="media-wrap"><figure class="media kind-screenshot " style="aspect-ratio:4 / 3"><img src="../../images/media/window-shortcuts-title.jpg" alt="A window shortcut in Settings matching titles that contain server, with the key D" loading="lazy"><span class="draft-badge">AI draft · replace</span></figure></div>
+    </div>
+
+    <div class="split">
+      <div>
+        <span class="eyebrow">In the switcher</span>
+        <h2>The row shows just that one key.</h2>
+        <p class="lede">Press it and the switcher closes on that window. No app key, no second letter.</p>
+        <p>The app keeps its key and its other windows keep their letters. If an app key and a window key clash, the app key wins and Settings shows a warning on both.</p>
+      </div>
+      <div class="media-wrap"><figure class="media kind-video " style="aspect-ratio:16 / 10"><img src="../../images/media/window-shortcuts-press.jpg" alt="Pressing Option-Tab then D jumps from Mail to the server Terminal window on another desktop" loading="lazy"><span class="draft-badge">AI draft · replace</span><span class="play" aria-hidden="true">▶</span></figure></div>
+    </div>
+  </div>
+</section>
+
+<section class="band tint">
+  <div class="wrap narrow">
+    <div class="head">
+      <span class="eyebrow">Settings</span>
+      <h2>In Settings → Shortcuts.</h2>
+    </div>
+    <div class="settings-list">
+      <div><div><b>Add Window…</b><span>Give an open window a key of its own. Needs Accessibility, like the window list.</span></div><em>None</em></div>
+      <div><div><b>Window title contains</b><span>The text a window's title must include to get the key. Case doesn't matter.</span></div><em>Full title</em></div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap narrow">
+    <div class="head">
+      <span class="eyebrow">FAQ</span>
+      <h2>Questions.</h2>
+    </div>
+    <div class="faq">
+      <details><summary>What if the window isn't open?</summary><p>The key waits. As soon as a window with that text in its title opens, it has the key again.</p></details>
+      <details><summary>Can a window's key be the same as an app's?</summary><p>Settings lets you, and shows an orange warning on both. In the switcher the app key wins, so pick another key for the window.</p></details>
+      <details><summary>How many windows can have their own key?</summary><p>As many as you have free keys. Each one takes a key that no app will get automatically.</p></details>
+      <details><summary>Does the window still have its two-key address?</summary><p>Yes. Its app's key and letter still work. The row just shows the shorter one.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="band tint">
+  <div class="wrap">
+    <nav class="pager" aria-label="More features">
+      <a href="../window-keys/"><small>← Previous</small>Two keys to any window</a>
+      <a href="../arrows-mouse/"><small>Next →</small>Arrows and mouse</a>
+    </nav>
+  </div>
+</section>
+
+<section class="cta" id="get">
+  <div class="wrap narrow center">
+    <h2>Try it on your own windows.</h2>
+    <p class="lede">It's free. Install it, press <kbd>⌥</kbd> <kbd>Tab</kbd>, and see every window you've got.</p>
+    <a class="btn btn-lg" id="download" href="https://github.com/parleer/window-switcher/releases/latest" data-fallback="https://github.com/parleer/window-switcher/releases/latest">Download Window Switcher for Mac</a>
+    <p class="meta" id="meta">macOS 13 Ventura or later · Apple silicon and Intel</p>
+  </div>
+</section>
+
+
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <div class="foot-brand">
+      <a class="brand" href="../../">
+        <img src="../../images/icon.png" alt="" width="28" height="28">
+        <span>Window Switcher</span>
+      </a>
+      <p>A free, keyboard-first window switcher for the Mac. Every window on every desktop, one or two keys away.</p>
+    </div>
+    <div class="foot-cols">
+      <div>
+        <h4>Window Switcher</h4>
+        <a href="../../#why">Why it exists</a>
+        <a href="https://github.com/parleer/window-switcher/releases">Release notes</a>
+        <a href="../../#get">Download</a>
+      </div>
+    </div>
+  </div>
+  <div class="foot-fine">
+    <p>Made by <a href="https://flyinghippo.com">Flying Hippo</a>. Free for macOS 13 Ventura or later, on Apple silicon and Intel. Signed and notarized by Apple. Not affiliated with Apple or Google; macOS and Chrome are their trademarks.</p>
+  </div>
+</footer>
+
+
+<script src="../../download.js"></script>
+<script src="../../site.js"></script>
+</body>
+</html>

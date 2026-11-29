@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Window Switcher · Stop hunting for windows</title>
+<meta name="description" content="A free, keyboard-first window switcher for the Mac. Option-Tab shows every window on every desktop, browser tabs too, each with a short key. Type the key and that window comes to the front, wherever it is.">
+<meta property="og:title" content="Window Switcher · Stop hunting for windows">
+<meta property="og:description" content="A free, keyboard-first window switcher for the Mac. Option-Tab shows every window on every desktop, browser tabs too, each with a short key. Type the key and that window comes to the front, wherever it is.">
+<link rel="icon" href="images/icon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Instrument+Sans:wght@400..700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="">
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="nav-in">
+    <a class="brand" href="">
+      <img src="images/icon.png" alt="" width="28" height="28">
+      <span>Window Switcher</span>
+    </a>
+    <a class="btn btn-sm" href="#get">Download</a>
+  </div>
+</header>
+
+<main id="main">
+
+
+<section class="hero">
+  <div class="wrap">
+    <span class="eyebrow">A window switcher for people with lots of windows</span>
+    <h1>Stop hunting for <em>windows</em>.</h1>
+    <p class="lede"><kbd>⌥</kbd> <kbd>Tab</kbd> shows every window on every desktop, browser tabs too, each with a short key. Type the key and that window comes to the front, wherever it is. No Mission Control, no squinting at thumbnails.</p>
+    <div class="btn-row">
+      <a class="btn" href="#get">Download free for Mac</a>
+      <a class="btn btn-ghost" href="#why">Why it exists</a>
+    </div>
+    <ul class="trust">
+      <li>Free</li>
+      <li>No account</li>
+      <li>Nothing runs in the background</li>
+      <li>macOS 13 or later</li>
+    </ul>
+    <div class="hero-demo">
+      <!-- Opens on the previous app's last window (Code's checkout.ts), as the app does.
+     Ordered as the app orders them: apps with keys set in Settings first (Code, Music,
+     Terminal), A to Z, then the rest A to Z. An app with one window shows no window letter. -->
+<div class="sw-desk" data-demo aria-label="Animated example: in Mail, pressing Option-Tab opens the switcher, then T and B switch to the server window in Terminal on another desktop" role="img">
+  <div class="sw-bar"><span data-bar-app>Mail</span><span>File</span><span>Edit</span><span>View</span><span data-bar-space>Desktop 1 · Tue 9:41</span></div>
+
+  <div class="sw-front" data-front="mail">
+    <div class="sw-tb"><i></i><i></i><i></i><b>Inbox — Re: launch checklist</b></div>
+    <pre>From: Priya
+Can you check the staging server before 10? The login page looked slow this morning.
+
+Thanks!</pre>
+  </div>
+  <div class="sw-front dark off" data-front="term">
+    <div class="sw-tb"><i></i><i></i><i></i><b>server — npm run dev</b></div>
+    <pre>&gt; app@2.4.0 dev
+&gt; next dev -p 3000
+
+<i>✓</i> Ready in 1.2s
+  GET /login 200 in 38ms
+  GET /api/session 200 in 12ms
+█</pre>
+  </div>
+
+  <div class="sw-panel off" data-panel>
+    <div class="sw-cols">
+      <div class="sw-col">
+        <div class="sw-group" data-app="code">
+          <div class="sw-app"><i class="sw-icon i1">C</i><span>Code</span><span class="sw-keys"><b>C</b></span></div>
+          <div class="sw-win sel" data-sel="code"><span>checkout.ts — web</span><span class="sw-keys"><b>C</b><b>A</b></span></div>
+          <div class="sw-win"><span>README.md — docs</span><span class="sw-keys"><b>C</b><b>B</b></span></div>
+          <div class="sw-win"><span>schema.sql — api</span><span class="sw-keys"><b>C</b><b>C</b></span></div>
+        </div>
+        <div class="sw-group" data-app="music">
+          <div class="sw-app"><i class="sw-icon i6">♪</i><span>Music</span><span class="sw-keys"><b>U</b></span></div>
+          <div class="sw-note">Not running. Choose it to open.</div>
+        </div>
+        <div class="sw-group" data-app="term">
+          <div class="sw-app"><i class="sw-icon i2">&gt;_</i><span>Terminal</span><span class="sw-keys"><b>T</b></span></div>
+          <div class="sw-win" data-sel="term-a"><span>api — zsh</span><span class="sw-keys"><b>T</b><b>A</b></span></div>
+          <div class="sw-win" data-sel="term-b"><span>server — npm run dev</span><i class="sw-space" title="On another desktop">⧉</i><span class="sw-keys"><b>T</b><b>B</b></span></div>
+          <div class="sw-win"><span>logs — tail -f</span><i class="sw-space" title="On another desktop">⧉</i><span class="sw-keys"><b>T</b><b>C</b></span></div>
+        </div>
+      </div>
+      <div class="sw-col">
+        <div class="sw-group" data-app="figma">
+          <div class="sw-app"><i class="sw-icon i6">F</i><span>Figma</span><span class="sw-keys"><b>F</b></span></div>
+          <div class="sw-win"><span>Checkout — v3</span><i class="sw-space" title="On another desktop">⧉</i><span class="sw-keys"><b>F</b><b>A</b></span></div>
+          <div class="sw-win"><span>Icons</span><i class="sw-space" title="On another desktop">⧉</i><span class="sw-keys"><b>F</b><b>B</b></span></div>
+        </div>
+        <div class="sw-group" data-app="chrome">
+          <div class="sw-app"><i class="sw-icon i3">G</i><span>Google Chrome</span><span class="sw-keys"><b>G</b></span></div>
+          <div class="sw-prof p1">Work</div>
+          <div class="sw-win p1"><span>Staging dashboard</span><span class="sw-keys"><b>G</b><b>A</b></span></div>
+          <div class="sw-win p1"><span>Pull request #412</span><span class="sw-keys"><b>G</b><b>B</b></span></div>
+          <div class="sw-prof p2">Personal</div>
+          <div class="sw-win p2"><span>Flights to Lisbon</span><span class="sw-keys"><b>G</b><b>C</b></span></div>
+        </div>
+      </div>
+      <div class="sw-col">
+        <div class="sw-group" data-app="mail">
+          <div class="sw-app"><i class="sw-icon i8">M</i><span>Mail</span><span class="sw-keys"><b>M</b></span></div>
+          <div class="sw-win"><span>Inbox — Re: launch checklist</span></div>
+        </div>
+        <div class="sw-group" data-app="notes">
+          <div class="sw-app"><i class="sw-icon i3">N</i><span>Notes</span><span class="sw-keys"><b>N</b></span></div>
+          <div class="sw-win"><span>Standup</span></div>
+        </div>
+        <div class="sw-group" data-app="slack">
+          <div class="sw-app"><i class="sw-icon i4">S</i><span>Slack</span><span class="sw-keys"><b>S</b></span></div>
+          <div class="sw-win"><span>#launch</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="sw-hint" data-hint>Press a shortcut · arrow keys or mouse to choose, ↩ to switch · esc close</div>
+  </div>
+
+  <div class="sw-press" aria-hidden="true"><kbd class="off" data-k>⌥</kbd><kbd class="off" data-k2>B</kbd></div>
+  <p class="sw-caption" data-caption>You're reading mail. The server is on another desktop.</p>
+</div>
+
+    </div>
+  </div>
+</section>
+
+<section class="band tint" id="why">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Why this exists</span>
+      <h2>The Mac's built-in <kbd>⌘</kbd> <kbd>Tab</kbd> takes you to the app. Not the window.</h2>
+      <p class="lede">This is the thing that made me build Window Switcher. Maybe it happens to you too. You're deep in something, you pop over to another app for a second, and when you come back, you're not where you were. Here's how it goes.</p>
+    </div>
+    <ol class="story">
+      <li>
+        <img src="images/story/problem-1-terminal.png" alt="A Terminal window on Desktop 1 running a dev server that's logging an error" loading="lazy">
+        <p><span>So you're in Terminal on Desktop 1, watching your dev server. Something breaks, and you want to look at the docs.</span></p>
+      </li>
+      <li>
+        <img src="images/story/problem-2-cmd-tab.png" alt="The macOS app switcher open over Terminal with Google Chrome selected" loading="lazy">
+        <p><span>You hit <kbd>⌘</kbd> <kbd>Tab</kbd> and pick Chrome. Chrome lives on Desktop 2, so the whole screen slides over. Fine so far.</span></p>
+      </li>
+      <li>
+        <img src="images/story/problem-3-wrong-window.png" alt="Desktop 2 with a different Terminal window in front of Chrome, labelled as the wrong terminal" loading="lazy">
+        <p><span>Got your answer, so you <kbd>⌘</kbd> <kbd>Tab</kbd> back to Terminal. Except there's a Terminal window on Desktop 2 as well, and <strong>that's</strong> the one macOS gives you. Not the one you were just in.</span></p>
+      </li>
+      <li>
+        <img src="images/story/problem-4-mission-control.png" alt="Mission Control showing three desktops along the top and this desktop's windows below" loading="lazy">
+        <p><span>Now you're in Mission Control (<kbd>⌃</kbd> <kbd>↑</kbd>) or App Exposé (<kbd>⌃</kbd> <kbd>↓</kbd>), squinting at thumbnails, trying to find your server. What a pain. And it's not once a day. It's all day.</span></p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">The fix</span>
+      <h2>Press <kbd>⌥</kbd> <kbd>Tab</kbd>. Pick the window.</h2>
+      <p class="lede">With Window Switcher, you press <kbd>⌥</kbd> <kbd>Tab</kbd> instead. You see every window on every desktop, each with a key, and the one you just left is already picked.</p>
+    </div>
+    <ol class="story s3 fix">
+      <li>
+        <img src="images/story/fix-1-switcher.png" alt="The Window Switcher panel listing Terminal, Code, Slack, Chrome tabs and Mail, with the server terminal selected" loading="lazy">
+        <p><span>Press <kbd>⌥</kbd> <kbd>Tab</kbd> and it's all there, from every desktop. Your terminal is already selected, so <kbd>↩</kbd> takes you back.</span></p>
+      </li>
+      <li>
+        <img src="images/story/fix-2-letters.png" alt="The panel after pressing T: Terminal's two windows show the letters A and B, the other apps are dimmed" loading="lazy">
+        <p><span>Want something else? Type its keys. <kbd>T</kbd> for Terminal, then <kbd>A</kbd> or <kbd>B</kbd> for the window you want.</span></p>
+      </li>
+      <li>
+        <img src="images/story/fix-3-back.png" alt="Back on Desktop 1 in the server terminal" loading="lazy">
+        <p><span>Either way, you're back on Desktop 1, in the exact window you left. No hunting.</span></p>
+      </li>
+    </ol>
+    <p class="story-end"><kbd>⌥</kbd> <kbd>Tab</kbd> <kbd>↩</kbd> to go back. <kbd>⌥</kbd> <kbd>Tab</kbd> and two letters to go anywhere.</p>
+  </div>
+</section>
+
+<section class="band tint">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">What it does</span>
+      <h2>A short list.</h2>
+    </div>
+    <div class="grid g3">
+      <div class="card">
+        <h3>Every window, every desktop</h3>
+        <p>Other desktops and full-screen apps are in the same list. Pick one and macOS switches you there.</p>
+      </div>
+      <div class="card">
+        <h3>Back to the exact window</h3>
+        <p>Pick an app and you get the window you were last using in it, wherever that window is.</p>
+      </div>
+      <div class="card">
+        <h3>Tabs, if you want them</h3>
+        <p>Turn on tabs for Chrome, Safari or iTerm2 and each tab gets its own row and key. Off by default.</p>
+      </div>
+      <div class="card">
+        <h3>Keys that stay put</h3>
+        <p>Every app gets a key and keeps it. Window letters follow the order windows were opened, so they don't shuffle.</p>
+      </div>
+      <div class="card">
+        <h3>Chrome, by profile</h3>
+        <p>Work, personal and client windows each sit under their profile's name, in its colour.</p>
+      </div>
+      <div class="card">
+        <h3><kbd>⌘</kbd> <kbd>Tab</kbd>, if you like</h3>
+        <p>Opens with <kbd>⌥</kbd> <kbd>Tab</kbd>, so the built-in switcher is untouched. Or let it take over <kbd>⌘</kbd> <kbd>Tab</kbd>; macOS gets it back when you quit.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Who it's for</span>
+      <h2>Anyone with more windows than fit on one screen.</h2>
+    </div>
+    <div class="grid g3">
+      <div class="card"><h3>Developers</h3><p>A server in one terminal, logs in another, two editors and a browser full of docs, spread over a couple of desktops.</p></div>
+      <div class="card"><h3>People who live in tabs</h3><p>Docs, PRs, dashboards and three Gmail accounts. With tabs turned on, each one is a couple of keys away.</p></div>
+      <div class="card"><h3>Spaces and full-screen people</h3><p>An app per desktop, a few in full screen. You stop swiping around to find things.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band tint">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Compared with what's built in</span>
+      <h2>What you get on top of <kbd>⌘</kbd> <kbd>Tab</kbd>.</h2>
+    </div>
+    <div class="table-scroll">
+      <table class="cmp">
+        <thead><tr><th></th><th class="us">Window Switcher</th><th>macOS</th></tr></thead>
+        <tbody>
+          <tr class="group"><th colspan="3">Cost and setup</th></tr>
+          <tr><th>Price</th><td class="us"><span class="yes">Free</span></td><td><span class="yes">Free</span><small>Built in</small></td></tr>
+          <tr><th>Works on Intel and Apple silicon</th><td class="us"><span class="yes">Yes</span><small>macOS 13 Ventura or later</small></td><td><span class="yes">Yes</span></td></tr>
+          <tr><th>Every app has a key from the start</th><td class="us"><span class="yes">Yes</span><small>Usually its first letter</small></td><td><span class="no">No</span><small>Apps are cycled, not keyed</small></td></tr>
+          <tr class="group"><th colspan="3">Getting to a window</th></tr>
+          <tr><th>Back to the window you left</th><td class="us"><span class="yes">Yes</span><small>The exact window, even on another desktop</small></td><td><span class="part">Partly</span><small>Goes to a window of that app on the current desktop, if there is one</small></td></tr>
+          <tr><th>Browser and terminal tabs</th><td class="us"><span class="yes">Yes</span><small>Chrome, Safari and iTerm2, optional</small></td><td><span class="no">No</span></td></tr>
+          <tr><th>Pick a window, not just an app</th><td class="us"><span class="yes">Yes</span><small>App's key, then the window's letter</small></td><td><span class="part">Partly</span><small>⌘` cycles the front app's windows; ⌃↓ shows them</small></td></tr>
+          <tr><th>One key for a favourite window</th><td class="us"><span class="yes">Yes</span><small>Matched by its title</small></td><td><span class="no">No</span></td></tr>
+          <tr><th>Keys that stay the same</th><td class="us"><span class="yes">Yes</span><small>App keys stay put; window letters follow opening order</small></td><td><span class="no">No</span><small>Apps are ordered by most recent use</small></td></tr>
+          <tr><th>Window titles you can read</th><td class="us"><span class="yes">Yes</span><small>Every window listed by name</small></td><td><span class="part">Partly</span><small>Mission Control shows thumbnails</small></td></tr>
+          <tr class="group"><th colspan="3">Desktops and Spaces</th></tr>
+          <tr><th>Windows on other desktops in the same list</th><td class="us"><span class="yes">Yes</span><small>Including full-screen apps</small></td><td><span class="part">Partly</span><small>Other desktops show as thumbnails in Mission Control</small></td></tr>
+          <tr><th>Go straight to a window on another desktop</th><td class="us"><span class="yes">Yes</span><small>Choose it and you're there</small></td><td><span class="part">Partly</span><small><kbd>⌘</kbd> <kbd>Tab</kbd> goes to a desktop with that app's windows</small></td></tr>
+          <tr class="group"><th colspan="3">Everyday use</th></tr>
+          <tr><th>Stays open after you let go</th><td class="us"><span class="yes">Yes</span><small>Waits for your key, or Esc</small></td><td><span class="no">No</span><small>Closes when you release ⌘</small></td></tr>
+          <tr><th>Opens apps that aren't running</th><td class="us"><span class="yes">Yes</span><small>For apps you've given a key</small></td><td><span class="no">No</span><small>Open apps only</small></td></tr>
+          <tr><th>Chrome windows grouped by profile</th><td class="us"><span class="yes">Yes</span><small>In each profile's colour</small></td><td><span class="no">No</span></td></tr>
+          <tr><th>Can open with <kbd>⌘</kbd> <kbd>Tab</kbd></th><td class="us"><span class="yes">Yes</span><small>Optional; macOS's comes back when it quits</small></td><td><span class="yes">Yes</span></td></tr>
+          <tr><th>Runs nothing between uses</th><td class="us"><span class="yes">Yes</span><small>Wakes on the shortcut</small></td><td><span class="yes">Yes</span><small>Part of macOS</small></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">The details</span>
+      <h2>Good to know.</h2>
+    </div>
+    <div class="facts">
+      <div><b>Free</b><span>No account, no trial, no subscription.</span></div>
+      <div><b>macOS 13 or later</b><span>One app for Apple silicon and Intel. Signed and notarized.</span></div>
+      <div><b>Accessibility permission</b><span>To list and raise windows. Without it, you still get apps.</span></div>
+      <div><b>Nothing in the background</b><span>No key logging, no polling. It wakes when you press <kbd>⌥</kbd> <kbd>Tab</kbd>.</span></div>
+      <div><b>No telemetry</b><span>The only network request is a daily update check, which you can turn off.</span></div>
+      <div><b>Never installs itself</b><span>It tells you about updates. You download them when you want.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="cta" id="get">
+  <div class="wrap narrow center">
+    <h2>Try it on your own windows.</h2>
+    <p class="lede">It's free. Install it, press <kbd>⌥</kbd> <kbd>Tab</kbd>, and see every window you've got.</p>
+    <a class="btn btn-lg" id="download" href="https://github.com/parleer/window-switcher/releases/latest" data-fallback="https://github.com/parleer/window-switcher/releases/latest">Download Window Switcher for Mac</a>
+    <p class="meta" id="meta">macOS 13 Ventura or later · Apple silicon and Intel</p>
+  </div>
+</section>
+
+
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <div class="foot-brand">
+      <a class="brand" href="">
+        <img src="images/icon.png" alt="" width="28" height="28">
+        <span>Window Switcher</span>
+      </a>
+      <p>A free, keyboard-first window switcher for the Mac. Every window on every desktop, one or two keys away.</p>
+    </div>
+    <div class="foot-cols">
+      <div>
+        <h4>Window Switcher</h4>
+        <a href="#why">Why it exists</a>
+        <a href="https://github.com/parleer/window-switcher/releases">Release notes</a>
+        <a href="#get">Download</a>
+      </div>
+    </div>
+  </div>
+  <div class="foot-fine">
+    <p>Made by <a href="https://flyinghippo.com">Flying Hippo</a>. Free for macOS 13 Ventura or later, on Apple silicon and Intel. Signed and notarized by Apple. Not affiliated with Apple or Google; macOS and Chrome are their trademarks.</p>
+  </div>
+</footer>
+
+
+<script src="download.js"></script>
+<script src="site.js"></script>
+</body>
+</html>
