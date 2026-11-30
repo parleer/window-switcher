@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tabs in the list · Window Switcher</title>
+<meta name="description" content="Turn on tabs for Google Chrome, Safari or iTerm2 and each tab gets its own row and keys, so you can switch straight to the PR or the terminal you want. Off by default, asks for Automation once.">
+<meta property="og:title" content="Tabs in the list · Window Switcher">
+<meta property="og:description" content="Turn on tabs for Google Chrome, Safari or iTerm2 and each tab gets its own row and keys, so you can switch straight to the PR or the terminal you want. Off by default, asks for Automation once.">
+<link rel="icon" href="../../images/icon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Instrument+Sans:wght@400..700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body class="">
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="nav-in">
+    <a class="brand" href="../../">
+      <img src="../../images/icon.png" alt="" width="28" height="28">
+      <span>Window Switcher</span>
+    </a>
+    <a class="btn btn-sm" href="../../#get">Download</a>
+  </div>
+</header>
+
+<main id="main">
+
+
+<section class="fhero">
+  <div class="wrap">
+    <p class="crumbs"><a href="../">Features</a> / Tabs in the list</p>
+    <span class="eyebrow">Tabs in the list</span>
+    <h1>Chrome, Safari and iTerm2 tabs get keys too.</h1>
+    <p class="lede">The PR you're reviewing is the fourth tab of a Chrome window on another desktop. Turn on tabs and it's a row in the switcher with its own two keys: <kbd>G</kbd> <kbd>C</kbd>.</p>
+    <p class="speed-note">● Off by default. Each app asks once for Automation permission</p>
+  </div>
+</section>
+
+<section class="band tint">
+  <div class="wrap">
+    <div class="sw-desk short">
+      <div class="sw-panel">
+        <div class="sw-cols">
+          <div class="sw-col">
+            <div class="sw-group">
+              <div class="sw-app"><i class="sw-icon i3">G</i><span>Google Chrome</span><span class="sw-keys"><b>G</b></span></div>
+              <div class="sw-prof p1">Work</div>
+              <div class="sw-win p1 on"><i class="sw-glyph">◍</i><span>Route Handlers · Docs</span><span class="sw-keys"><b>G</b><b>A</b></span></div>
+              <div class="sw-win p1"><i class="sw-glyph">◍</i><span>Staging dashboard</span><span class="sw-keys"><b>G</b><b>B</b></span></div>
+              <div class="sw-win p1 sel"><i class="sw-glyph">◍</i><span>Pull request #412</span><span class="sw-keys"><b>G</b><b>C</b></span></div>
+              <div class="sw-div"></div>
+              <div class="sw-win p1 on"><i class="sw-glyph">◍</i><span>Sentry · shop-api</span><i class="sw-space" title="On another desktop">⧉</i><span class="sw-keys"><b>G</b><b>D</b></span></div>
+              <div class="sw-prof p2">Personal</div>
+              <div class="sw-win p2 on"><i class="sw-glyph">◍</i><span>Flights to Lisbon</span><i class="sw-space" title="On another desktop">⧉</i><span class="sw-keys"><b>G</b><b>E</b></span></div>
+            </div>
+          </div>
+          <div class="sw-col">
+            <div class="sw-group">
+              <div class="sw-app"><i class="sw-icon i2">&gt;_</i><span>iTerm2</span><span class="sw-keys"><b>I</b></span></div>
+              <div class="sw-win on"><i class="sw-glyph">&gt;_</i><span>npm run dev</span><span class="sw-keys"><b>I</b><b>A</b></span></div>
+              <div class="sw-win"><i class="sw-glyph">&gt;_</i><span>tail -f worker.log</span><span class="sw-keys"><b>I</b><b>B</b></span></div>
+              <div class="sw-div"></div>
+              <div class="sw-win"><i class="sw-glyph">&gt;_</i><span>psql shop_dev</span><i class="sw-space" title="On another desktop">⧉</i><span class="sw-keys"><b>I</b><b>C</b></span></div>
+              <div class="sw-win on"><i class="sw-glyph">&gt;_</i><span>ssh prod</span><i class="sw-space" title="On another desktop">⧉</i><span class="sw-keys"><b>I</b><b>D</b></span></div>
+            </div>
+            <div class="sw-group">
+              <div class="sw-app"><i class="sw-icon i4">S</i><span>Slack</span><span class="sw-keys"><b>S</b></span></div>
+              <div class="sw-win"><span>#shop-launch</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="sw-hint">Press a shortcut · arrow keys or mouse to choose, ↩ to switch · esc close</div>
+      </div>
+    </div>
+    <p class="meta center">One row per tab. The active tab in each window is in bold, and a line separates one window's tabs from the next.</p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <span class="eyebrow">What changes</span>
+        <h2>Each window's row becomes a row per tab.</h2>
+        <p class="lede">macOS only knows about windows. Tabs belong to the app, so Window Switcher asks Chrome, Safari and iTerm2 for them through AppleScript.</p>
+        <ul class="checks">
+          <li><strong>Tabs take the window letters</strong>, in order: <kbd>G</kbd> <kbd>A</kbd>, <kbd>G</kbd> <kbd>B</kbd>, and so on down the list.</li>
+          <li><strong>Grouped by Chrome profile</strong> when <a href="../chrome-profiles/">profile grouping</a> is on, then by window.</li>
+          <li><strong>An icon</strong> marks a tab row: a globe for Chrome and Safari, a terminal for iTerm2.</li>
+        </ul>
+      </div>
+      <div class="media-wrap"><figure class="media bare"><img src="../../images/story/fix-1-switcher.png" alt="The switcher with Chrome tabs listed under Work and Personal profiles, each with its keys" loading="lazy"></figure></div>
+    </div>
+
+    <div class="split flip">
+      <div>
+        <span class="eyebrow">Switching</span>
+        <h2>Pick a tab and its window comes up showing it.</h2>
+        <p class="lede">Choosing a tab that isn't active makes it the active tab first, then raises the window, switching Space if it's on another desktop. You don't see the old tab flash past.</p>
+        <ul class="checks">
+          <li><strong>Going back to an app</strong> returns to the tab you were on. See <a href="../exact-window/">Back to the exact window</a>.</li>
+          <li><strong>A window's own key</strong> goes to that window's active tab. See <a href="../window-shortcuts/">A window's own key</a>.</li>
+        </ul>
+      </div>
+      <div class="media-wrap"><figure class="media kind-video " style="aspect-ratio:16 / 10"><img src="../../images/media/tabs-switch.jpg" alt="Pressing G then C switches to a background Chrome tab, which comes up in front" loading="lazy"><span class="draft-badge">AI draft · replace</span><span class="play" aria-hidden="true">▶</span></figure></div>
+    </div>
+
+    <div class="split">
+      <div>
+        <span class="eyebrow">Permission and timing</span>
+        <h2>Asked once, from Settings. Never mid-switch.</h2>
+        <p class="lede">Reading tabs needs Automation permission for each app (Privacy &amp; Security › Automation). Window Switcher only asks when you turn the option on in Settings, because the macOS prompt blocks until you answer. When the switcher opens it only reads tabs from apps that already said yes.</p>
+        <ul class="checks">
+          <li><strong>Half a second at most.</strong> The switcher waits up to 0.5 s for tabs while it opens. An app that's slower is shown without tabs that time.</li>
+          <li><strong>Titles only.</strong> Tab titles, plus the address for browsers. Nothing is changed except which tab is active when you pick one.</li>
+          <li><strong>Only when you open the switcher.</strong> Nothing is read in the background.</li>
+        </ul>
+      </div>
+      <div class="media-wrap"><figure class="media kind-screenshot " style="aspect-ratio:4 / 3"><img src="../../images/media/tabs-settings.jpg" alt="Settings, General tab, the Tabs group with Show Google Chrome tabs, Show Safari tabs and Show iTerm2 tabs" loading="lazy"><span class="draft-badge">AI draft · replace</span></figure></div>
+    </div>
+  </div>
+</section>
+
+<section class="band tint">
+  <div class="wrap narrow">
+    <div class="head">
+      <span class="eyebrow">Settings</span>
+      <h2>In Settings → General → Tabs.</h2>
+      <p class="lede">"List each tab instead of each window, so you can switch straight to a tab. Each app asks once for permission to let Window Switcher control it."</p>
+    </div>
+    <div class="settings-list">
+      <div><div><b>Show Google Chrome tabs</b><span>A row per Chrome tab. Turning it on asks for Automation permission for Chrome, once.</span></div><em>Off</em></div>
+      <div><div><b>Show Safari tabs</b><span>A row per Safari tab. Turning it on asks for Automation permission for Safari, once.</span></div><em>Off</em></div>
+      <div><div><b>Show iTerm2 tabs</b><span>A row per iTerm2 tab. Turning it on asks for Automation permission for iTerm2, once.</span></div><em>Off</em></div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap narrow">
+    <div class="head">
+      <span class="eyebrow">FAQ</span>
+      <h2>Questions.</h2>
+    </div>
+    <div class="faq">
+      <details><summary>Why only Chrome, Safari and iTerm2?</summary><p>Tabs come from each app's AppleScript dictionary, and these three expose them. Other apps' windows are listed as usual.</p></details>
+      <details><summary>What if I said no to the permission?</summary><p>That app's windows are listed without tabs. Settings → Permissions shows its status while that app's tabs are turned on, with an Open System Settings button to change your mind.</p></details>
+      <details><summary>Does it slow the switcher down?</summary><p>Tabs are read in parallel with the window list, and the switcher waits 0.5 s at most. If Chrome is busy, you get its windows without tabs that time.</p></details>
+      <details><summary>I have 80 Chrome tabs. Will they fit?</summary><p>A busy app spreads across columns. If there's still more than 90% of the screen can show, it ends with "and N more", and its key shows every tab. See <a href="../layout/">Columns that fit your screen</a>.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="band tint">
+  <div class="wrap">
+    <nav class="pager" aria-label="More features">
+      <a href="../chrome-profiles/"><small>← Previous</small>Chrome by profile</a>
+      <a href="../automatic-keys/"><small>Next →</small>Automatic keys</a>
+    </nav>
+  </div>
+</section>
+
+<section class="cta" id="get">
+  <div class="wrap narrow center">
+    <h2>Download Window Switcher</h2>
+    <p class="lede">Free for macOS 13 or later. Install it and press <kbd>⌥</kbd> <kbd>Tab</kbd>.</p>
+    <a class="btn btn-lg" id="download" href="https://github.com/parleer/window-switcher/releases/latest" data-fallback="https://github.com/parleer/window-switcher/releases/latest">Download Window Switcher for Mac</a>
+    <p class="meta" id="meta">macOS 13 Ventura or later · Apple silicon and Intel</p>
+  </div>
+</section>
+
+
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <div class="foot-brand">
+      <a class="brand" href="../../">
+        <img src="../../images/icon.png" alt="" width="28" height="28">
+        <span>Window Switcher</span>
+      </a>
+      <p>A free, keyboard-first window switcher for the Mac. Every window on every desktop, one or two keys away.</p>
+    </div>
+    <div class="foot-cols">
+      <div>
+        <h4>Window Switcher</h4>
+        <a href="../../#why">Why it exists</a>
+        <a href="https://github.com/parleer/window-switcher/releases">Release notes</a>
+        <a href="../../#get">Download</a>
+      </div>
+    </div>
+  </div>
+  <div class="foot-fine">
+    <p>Made by <a href="https://flyinghippo.com">Flying Hippo</a>. Free for macOS 13 Ventura or later, on Apple silicon and Intel. Signed and notarized by Apple. Not affiliated with Apple or Google; macOS and Chrome are their trademarks.</p>
+  </div>
+</footer>
+
+
+<script src="../../download.js"></script>
+<script src="../../site.js"></script>
+</body>
+</html>

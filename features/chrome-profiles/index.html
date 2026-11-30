@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chrome by profile · Window Switcher</title>
+<meta name="description" content="Google Chrome&#x27;s windows are grouped under each profile&#x27;s name, in the colour you chose for it in Chrome, with the profile dropped from each title.">
+<meta property="og:title" content="Chrome by profile · Window Switcher">
+<meta property="og:description" content="Google Chrome&#x27;s windows are grouped under each profile&#x27;s name, in the colour you chose for it in Chrome, with the profile dropped from each title.">
+<link rel="icon" href="../../images/icon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Instrument+Sans:wght@400..700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body class="">
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="nav-in">
+    <a class="brand" href="../../">
+      <img src="../../images/icon.png" alt="" width="28" height="28">
+      <span>Window Switcher</span>
+    </a>
+    <a class="btn btn-sm" href="../../#get">Download</a>
+  </div>
+</header>
+
+<main id="main">
+
+
+<section class="fhero">
+  <div class="wrap">
+    <p class="crumbs"><a href="../">Features</a> / Chrome by profile</p>
+    <span class="eyebrow">Chrome by profile</span>
+    <h1>Chrome windows are grouped by profile.</h1>
+    <p class="lede">Each Chrome profile gets a heading in the colour you gave it in Chrome, with its windows underneath. Two staging dashboards open in two profiles stop looking identical.</p>
+    <p class="speed-note">● On by default. Nothing to set up</p>
+  </div>
+</section>
+
+<section class="band tint">
+  <div class="wrap">
+    <div class="sw-desk short">
+      <div class="sw-panel">
+        <div class="sw-cols">
+          <div class="sw-col">
+            <div class="sw-group">
+              <div class="sw-app"><i class="sw-icon i1">C</i><span>Code</span><span class="sw-keys"><b>C</b></span></div>
+              <div class="sw-win"><span>checkout.ts — web</span></div>
+            </div>
+            <div class="sw-group">
+              <div class="sw-app"><i class="sw-icon i3">G</i><span>Google Chrome</span><span class="sw-keys"><b>G</b></span></div>
+              <div class="sw-prof p3">Client B</div>
+              <div class="sw-win p3 sel"><span>Staging dashboard</span><span class="sw-keys"><b>G</b><b>A</b></span></div>
+              <div class="sw-win p3"><span>Q3 report — Google Docs</span><span class="sw-keys"><b>G</b><b>B</b></span></div>
+              <div class="sw-prof p2">Personal</div>
+              <div class="sw-win p2"><span>Flights to Lisbon</span><span class="sw-keys"><b>G</b><b>C</b></span></div>
+              <div class="sw-prof p1">Work</div>
+              <div class="sw-win p1"><span>Pull request #412</span><i class="sw-space" title="On another desktop">⧉</i><span class="sw-keys"><b>G</b><b>D</b></span></div>
+              <div class="sw-win p1"><span>Inbox</span><span class="sw-keys"><b>G</b><b>E</b></span></div>
+              <div class="sw-win p1"><span>Release checklist</span><span class="sw-keys"><b>G</b><b>F</b></span></div>
+            </div>
+          </div>
+          <div class="sw-col">
+            <div class="sw-group">
+              <div class="sw-app"><i class="sw-icon i4">S</i><span>Slack</span><span class="sw-keys"><b>S</b></span></div>
+              <div class="sw-win"><span>#launch</span></div>
+            </div>
+            <div class="sw-group">
+              <div class="sw-app"><i class="sw-icon i2">&gt;_</i><span>Terminal</span><span class="sw-keys"><b>T</b></span></div>
+              <div class="sw-win"><span>api — zsh</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="sw-hint">Press a shortcut · arrow keys or mouse to choose, ↩ to switch · esc close</div>
+      </div>
+    </div>
+    <p class="meta center">Three Chrome profiles, each under its own name and colour. The letters run straight down the list.</p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <span class="eyebrow">How it works</span>
+        <h2>One heading per profile, in its colour.</h2>
+        <p class="lede">The names and colours come from Chrome's own <code>Local State</code> file, re-read only when it changes. Each profile gets a heading, and each of its windows a bar in that colour.</p>
+        <ul class="checks">
+          <li><strong>Profiles A to Z.</strong> Windows keep their order within each one.</li>
+          <li><strong>Letters follow the list.</strong> <kbd>G</kbd> <kbd>A</kbd> is the first window under the first profile, and so on down.</li>
+          <li><strong>Nothing to configure.</strong> The names and colours are the ones you already picked in Chrome.</li>
+        </ul>
+      </div>
+      <div class="media-wrap"><figure class="media kind-screenshot " style="aspect-ratio:16 / 10"><img src="../../images/media/chrome-profiles-colours.jpg" alt="Chrome windows in the switcher grouped under three coloured profile headings" loading="lazy"><span class="draft-badge">AI draft · replace</span></figure></div>
+    </div>
+
+    <div class="split flip">
+      <div>
+        <span class="eyebrow">Shorter titles</span>
+        <h2>The profile drops out of the title.</h2>
+        <p class="lede">Chrome ends every window title with "Google Chrome" and the profile's name. The heading already says which profile it is, so both go. What's left is the page's title.</p>
+        <ul class="checks">
+          <li><strong>More of the title fits.</strong> "Staging dashboard", not "Staging dashboard - Google Chrome - Client B".</li>
+          <li><strong>Grouping only changes the listing.</strong> Every window still has its keys.</li>
+        </ul>
+      </div>
+      <div class="media-wrap"><figure class="media kind-icon " style="aspect-ratio:4 / 3"><img src="../../images/media/chrome-profiles-titles.jpg" alt="Diagram: Chrome&#x27;s long window titles becoming short titles under a profile heading" loading="lazy"><span class="draft-badge">AI draft · replace</span></figure></div>
+    </div>
+
+    <div class="split">
+      <div>
+        <span class="eyebrow">Who it's for</span>
+        <h2>Handy if you keep a profile per client.</h2>
+        <p class="lede">Or just work and personal. You can see whose window it is before you press its two keys.</p>
+      </div>
+      <div class="media-wrap"><figure class="media kind-video " style="aspect-ratio:16 / 10"><img src="../../images/media/chrome-profiles-switch.jpg" alt="Pressing G shows Chrome&#x27;s windows by profile, then a letter switches to a Client B window" loading="lazy"><span class="draft-badge">AI draft · replace</span><span class="play" aria-hidden="true">▶</span></figure></div>
+    </div>
+  </div>
+</section>
+
+<section class="band tint">
+  <div class="wrap narrow">
+    <div class="head">
+      <span class="eyebrow">Settings</span>
+      <h2>In Settings → General.</h2>
+    </div>
+    <div class="settings-list">
+      <div><div><b>Group Chrome windows by profile</b><span>List Google Chrome's windows under each profile's name, in the colour you chose for it in Chrome.</span></div><em>On</em></div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap narrow">
+    <div class="head">
+      <span class="eyebrow">FAQ</span>
+      <h2>Questions.</h2>
+    </div>
+    <div class="faq">
+      <details><summary>Do I need to set anything up?</summary><p>No. If you use more than one Chrome profile, the grouping is there the first time you open the switcher.</p></details>
+      <details><summary>Which browsers does it work with?</summary><p>Google Chrome only, not other Chromium browsers. Their windows are listed by title as usual.</p></details>
+      <details><summary>What does it read from Chrome?</summary><p>The window titles it already shows, plus Chrome's list of profile names and colours on your Mac. Nothing leaves your Mac. With <a href="../tabs/">tabs</a> on, tabs are grouped by profile too.</p></details>
+      <details><summary>What happens if I turn it off?</summary><p>Chrome's windows are listed in one group, and each title keeps the profile's name at the end so you can still tell them apart.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="band tint">
+  <div class="wrap">
+    <nav class="pager" aria-label="More features">
+      <a href="../layout/"><small>← Previous</small>Columns that fit your screen</a>
+      <a href="../tabs/"><small>Next →</small>Tabs in the list</a>
+    </nav>
+  </div>
+</section>
+
+<section class="cta" id="get">
+  <div class="wrap narrow center">
+    <h2>Download Window Switcher</h2>
+    <p class="lede">Free for macOS 13 or later. Install it and press <kbd>⌥</kbd> <kbd>Tab</kbd>.</p>
+    <a class="btn btn-lg" id="download" href="https://github.com/parleer/window-switcher/releases/latest" data-fallback="https://github.com/parleer/window-switcher/releases/latest">Download Window Switcher for Mac</a>
+    <p class="meta" id="meta">macOS 13 Ventura or later · Apple silicon and Intel</p>
+  </div>
+</section>
+
+
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <div class="foot-brand">
+      <a class="brand" href="../../">
+        <img src="../../images/icon.png" alt="" width="28" height="28">
+        <span>Window Switcher</span>
+      </a>
+      <p>A free, keyboard-first window switcher for the Mac. Every window on every desktop, one or two keys away.</p>
+    </div>
+    <div class="foot-cols">
+      <div>
+        <h4>Window Switcher</h4>
+        <a href="../../#why">Why it exists</a>
+        <a href="https://github.com/parleer/window-switcher/releases">Release notes</a>
+        <a href="../../#get">Download</a>
+      </div>
+    </div>
+  </div>
+  <div class="foot-fine">
+    <p>Made by <a href="https://flyinghippo.com">Flying Hippo</a>. Free for macOS 13 Ventura or later, on Apple silicon and Intel. Signed and notarized by Apple. Not affiliated with Apple or Google; macOS and Chrome are their trademarks.</p>
+  </div>
+</footer>
+
+
+<script src="../../download.js"></script>
+<script src="../../site.js"></script>
+</body>
+</html>

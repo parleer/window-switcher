@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Option-Tab that waits · Window Switcher</title>
+<meta name="description" content="Press Option-Tab and let go. The switcher stays open until you press a key or Esc, so there&#x27;s no modifier to hold while you read.">
+<meta property="og:title" content="Option-Tab that waits · Window Switcher">
+<meta property="og:description" content="Press Option-Tab and let go. The switcher stays open until you press a key or Esc, so there&#x27;s no modifier to hold while you read.">
+<link rel="icon" href="../../images/icon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Instrument+Sans:wght@400..700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body class="">
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="nav-in">
+    <a class="brand" href="../../">
+      <img src="../../images/icon.png" alt="" width="28" height="28">
+      <span>Window Switcher</span>
+    </a>
+    <a class="btn btn-sm" href="../../#get">Download</a>
+  </div>
+</header>
+
+<main id="main">
+
+
+<section class="fhero">
+  <div class="wrap">
+    <p class="crumbs"><a href="../">Features</a> / <kbd>⌥</kbd> <kbd>Tab</kbd> that waits</p>
+    <span class="eyebrow"><kbd>⌥</kbd> <kbd>Tab</kbd> that waits</span>
+    <h1>Press <kbd data-label="option">⌥</kbd> <kbd>Tab</kbd>, let go, and it stays open.</h1>
+    <p class="lede">Nothing to hold down while you read. The switcher closes when you press an app's key, a window's key, or Esc.</p>
+    <p class="speed-note">● Opening it needs no permission</p>
+  </div>
+</section>
+
+<section class="band tint">
+  <div class="wrap">
+    <div class="sw-desk short">
+      <div class="sw-panel">
+        <div class="sw-cols">
+          <div class="sw-col">
+            <div class="sw-group">
+              <div class="sw-app"><i class="sw-icon i1">C</i><span>Code</span><span class="sw-keys"><b>C</b></span></div>
+              <div class="sw-win"><span>checkout.ts — web</span><span class="sw-keys"><b>C</b><b>A</b></span></div>
+              <div class="sw-win"><span>README.md — docs</span><span class="sw-keys"><b>C</b><b>B</b></span></div>
+            </div>
+            <div class="sw-group">
+              <div class="sw-app"><i class="sw-icon i3">G</i><span>Google Chrome</span><span class="sw-keys"><b>G</b></span></div>
+              <div class="sw-win"><span>Staging dashboard</span><span class="sw-keys"><b>G</b><b>A</b></span></div>
+              <div class="sw-win"><span>Pull request #412</span><span class="sw-keys"><b>G</b><b>B</b></span></div>
+            </div>
+          </div>
+          <div class="sw-col">
+            <div class="sw-group">
+              <div class="sw-app"><i class="sw-icon i4">S</i><span>Slack</span><span class="sw-keys"><b>S</b></span></div>
+              <div class="sw-win"><span>#launch</span></div>
+            </div>
+            <div class="sw-group">
+              <div class="sw-app"><i class="sw-icon i2">&gt;_</i><span>Terminal</span><span class="sw-keys"><b>T</b></span></div>
+              <div class="sw-win sel"><span>api — zsh</span><span class="sw-keys"><b>T</b><b>A</b></span></div>
+              <div class="sw-win"><span>server — npm run dev</span><i class="sw-space" title="On another desktop">⧉</i><span class="sw-keys"><b>T</b><b>B</b></span></div>
+            </div>
+          </div>
+        </div>
+        <div class="sw-hint">Press a shortcut · arrow keys or mouse to choose, ↩ to switch · esc close</div>
+      </div>
+    </div>
+    <p class="meta center">Both keys released. The list stays up, with the window you were last in selected.</p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <span class="eyebrow">How it opens</span>
+        <h2>It stays open until you press something.</h2>
+        <p class="lede">The macOS switcher closes the moment you let go of ⌘, so you read the list against the clock. This one doesn't close until you choose.</p>
+        <ul class="checks">
+          <li><strong>One or two keys.</strong> An app's key, or an app's key then a window's letter.</li>
+          <li><strong>↩ goes back.</strong> The selection starts on the window you were in before this one.</li>
+          <li><strong><kbd>⇧</kbd> <kbd>⌥</kbd> <kbd>Tab</kbd> goes the other way.</strong> It opens one row up from the usual start, like <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>Tab</kbd>.</li>
+        </ul>
+      </div>
+      <div class="media-wrap"><figure class="media kind-video " style="aspect-ratio:16 / 10"><img src="../../images/media/option-tab-open.jpg" alt="Pressing Option-Tab and letting go: the switcher stays open until T then B is pressed" loading="lazy"><span class="draft-badge">AI draft · replace</span><span class="play" aria-hidden="true">▶</span></figure></div>
+    </div>
+
+    <div class="split flip">
+      <div>
+        <span class="eyebrow">Esc steps back</span>
+        <h2>A wrong key costs you one Esc.</h2>
+        <p class="lede">Pressed the wrong app's key? Esc puts the switcher back how it opened, same selection, and you type again.</p>
+        <ul class="checks">
+          <li><strong>Esc Esc always closes</strong>, from anywhere.</li>
+          <li><strong>⌫ steps back too.</strong></li>
+          <li><strong>Clicking outside closes it.</strong> Nothing switches.</li>
+        </ul>
+      </div>
+      <div class="media-wrap"><figure class="media kind-video " style="aspect-ratio:16 / 10"><img src="../../images/media/option-tab-esc.jpg" alt="After pressing an app&#x27;s key, Esc returns the switcher to its starting view" loading="lazy"><span class="draft-badge">AI draft · replace</span><span class="play" aria-hidden="true">▶</span></figure></div>
+    </div>
+
+    <div class="split">
+      <div>
+        <span class="eyebrow">Your shortcut</span>
+        <h2>macOS doesn't use <kbd data-label="option">⌥</kbd> <kbd>Tab</kbd>, so it's free.</h2>
+        <p class="lede">Window Switcher takes <kbd>⌥</kbd> <kbd>Tab</kbd> and leaves <kbd>⌘</kbd> <kbd>Tab</kbd> alone. If you're coming from Windows, it's Alt-Tab in the same place.</p>
+        <ul class="checks">
+          <li><strong>Any shortcut works.</strong> Record a different one in Settings → General.</li>
+          <li><strong><kbd>⌘</kbd> <kbd>Tab</kbd> too, if you want.</strong> One switch makes Command-Tab open it as well. See <a href="../command-tab/">Replace <kbd>⌘</kbd> <kbd>Tab</kbd></a>.</li>
+          <li><strong>Password fields don't block it.</strong> A focused password field in another app doesn't stop the shortcut.</li>
+        </ul>
+      </div>
+      <div class="media-wrap"><figure class="media kind-screenshot " style="aspect-ratio:4 / 3"><img src="../../images/media/option-tab-settings.jpg" alt="Settings, General tab, showing the Open with shortcut set to Option-Tab" loading="lazy"><span class="draft-badge">AI draft · replace</span></figure></div>
+    </div>
+  </div>
+</section>
+
+<section class="band tint">
+  <div class="wrap narrow">
+    <div class="head">
+      <span class="eyebrow">Settings</span>
+      <h2>In Settings → General.</h2>
+    </div>
+    <div class="settings-list">
+      <div><div><b>Open with</b><span>The shortcut that opens the switcher. Click it and press a new one.</span></div><em><kbd>⌥</kbd> <kbd>Tab</kbd></em></div>
+      <div><div><b>Also open with <kbd>⌘</kbd> <kbd>Tab</kbd>, replacing the macOS app switcher</b><span>Command-Tab opens Window Switcher too.</span></div><em>Off</em></div>
+      <div><div><b>Esc closes the switcher right away</b><span>One Esc always closes, instead of stepping back first.</span></div><em>Off</em></div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap narrow">
+    <div class="head">
+      <span class="eyebrow">FAQ</span>
+      <h2>Questions.</h2>
+    </div>
+    <div class="faq">
+      <details><summary>Do I have to keep holding ⌥?</summary><p>No. Press <kbd>⌥</kbd> <kbd>Tab</kbd> and let go. The switcher stays open until you choose something or close it.</p></details>
+      <details><summary>How do I close it without switching?</summary><p>Esc. If you've already pressed an app's key, the first Esc steps back and the second closes. Clicking outside the panel works too.</p></details>
+      <details><summary>Does <kbd>⌥</kbd> <kbd>Tab</kbd> clash with anything?</summary><p>Not system-wide. A few text fields use it to type a tab character. If you need that, pick another shortcut in Settings → General.</p></details>
+      <details><summary>Does it need a permission to open?</summary><p>No. Accessibility is only needed to list and switch windows. Without it you still see and switch apps.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="band tint">
+  <div class="wrap">
+    <nav class="pager" aria-label="More features">
+      <a href="../"><small>← Back to</small>All features</a>
+      <a href="../command-tab/"><small>Next →</small>Replace <kbd>⌘</kbd> <kbd>Tab</kbd></a>
+    </nav>
+  </div>
+</section>
+
+<section class="cta" id="get">
+  <div class="wrap narrow center">
+    <h2>Download Window Switcher</h2>
+    <p class="lede">Free for macOS 13 or later. Install it and press <kbd>⌥</kbd> <kbd>Tab</kbd>.</p>
+    <a class="btn btn-lg" id="download" href="https://github.com/parleer/window-switcher/releases/latest" data-fallback="https://github.com/parleer/window-switcher/releases/latest">Download Window Switcher for Mac</a>
+    <p class="meta" id="meta">macOS 13 Ventura or later · Apple silicon and Intel</p>
+  </div>
+</section>
+
+
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <div class="foot-brand">
+      <a class="brand" href="../../">
+        <img src="../../images/icon.png" alt="" width="28" height="28">
+        <span>Window Switcher</span>
+      </a>
+      <p>A free, keyboard-first window switcher for the Mac. Every window on every desktop, one or two keys away.</p>
+    </div>
+    <div class="foot-cols">
+      <div>
+        <h4>Window Switcher</h4>
+        <a href="../../#why">Why it exists</a>
+        <a href="https://github.com/parleer/window-switcher/releases">Release notes</a>
+        <a href="../../#get">Download</a>
+      </div>
+    </div>
+  </div>
+  <div class="foot-fine">
+    <p>Made by <a href="https://flyinghippo.com">Flying Hippo</a>. Free for macOS 13 Ventura or later, on Apple silicon and Intel. Signed and notarized by Apple. Not affiliated with Apple or Google; macOS and Chrome are their trademarks.</p>
+  </div>
+</footer>
+
+
+<script src="../../download.js"></script>
+<script src="../../site.js"></script>
+</body>
+</html>
