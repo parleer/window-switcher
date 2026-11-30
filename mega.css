@@ -1,0 +1,346 @@
+/* The mega hero: a Mac screen at 1440 × 900 points with two desktops, drawn in HTML and played
+   by js/mega.js (see site-src/mega/mega-hero.md, the script). Everything is scoped to
+   .mega-screen; the screen is scaled to fit its box (.mega-stage). */
+
+.mega-stage { position: relative; width: 100%; aspect-ratio: 1440 / 900; overflow: hidden; border-radius: 14px; box-shadow: var(--shadow-lg); background: #000; }
+.mega-screen {
+  position: absolute; left: 0; top: 0; width: 1440px; height: 900px; overflow: hidden; transform-origin: 0 0;
+  font: 13px/1.35 -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, sans-serif;
+  color: #1d1d1f; -webkit-font-smoothing: antialiased; text-align: left;
+}
+.mega-screen p, .mega-screen h1, .mega-screen h2, .mega-screen h3, .mega-screen h4, .mega-screen h5, .mega-screen h6 { text-wrap: wrap; letter-spacing: normal; }
+.mega-screen kbd { font: inherit; padding: 0; border: 0; background: none; }
+
+/* The two desktops slide sideways, as macOS does; the menu bar and the Dock stay put. */
+.mega-screen .mg-desk { position: absolute; inset: 0; transition: transform .55s cubic-bezier(.45, 0, .2, 1); }
+.mega-screen.instant .mg-desk { transition: none; }
+
+/* Keys being pressed, above the Dock. */
+.mega-screen .mg-keys { position: absolute; z-index: 60; left: 0; right: 0; bottom: 44px; display: flex; justify-content: center; gap: 10px; pointer-events: none; }
+.mega-screen .mg-keys kbd {
+  font: 600 30px/1 "SF Mono", ui-monospace, Menlo, monospace; padding: 14px 20px; border-radius: 14px; min-width: 64px; text-align: center;
+  background: #fff; color: #16181b; border: 1px solid #cfcfc8; border-bottom-width: 4px; box-shadow: 0 12px 32px #0007;
+}
+/* The switcher, centred near the top, at the app's size for this screen. */
+.mega-screen .mg-switcher { position: absolute; z-index: 55; left: 50%; top: 64px; transform: translateX(-50%); }
+.mega-screen .mg-switcher .sw-col { width: 300px; }
+.mega-screen .mg-switcher .sw-panel { font-size: 14px; }
+.mega-screen .mg-switcher .sw-win { height: 27px; font-size: 13.5px; }
+.mega-screen .mg-switcher .sw-app { height: 36px; font-size: 14.5px; }
+.mega-caption { margin: 18px auto 0; text-align: center; font: 600 clamp(16px, 1.6vw, 20px)/1.4 var(--sans); color: var(--ink); min-height: 1.4em; }
+
+.mega-screen .mono { font-family: "SF Mono", ui-monospace, Menlo, monospace; }
+
+/* ---- wallpapers ---- */
+.mega-screen .d1 {
+  background:
+    radial-gradient(60% 55% at 78% 22%, #8fc1ff 0%, transparent 60%),
+    radial-gradient(70% 60% at 15% 85%, #3e2a9c 0%, transparent 65%),
+    radial-gradient(50% 50% at 55% 60%, #2f6fe0 0%, transparent 70%),
+    linear-gradient(165deg, #0a1a44 0%, #12358f 45%, #2a62d4 70%, #7fb0f2 100%);
+}
+.mega-screen .d2 {
+  background:
+    radial-gradient(60% 55% at 20% 20%, #ffb58a 0%, transparent 60%),
+    radial-gradient(65% 60% at 85% 80%, #7a2d6e 0%, transparent 65%),
+    radial-gradient(50% 50% at 60% 40%, #f06a4a 0%, transparent 70%),
+    linear-gradient(200deg, #3a1236 0%, #a3364a 45%, #e8784a 75%, #ffc98f 100%);
+}
+
+/* ---- menu bar ---- */
+.mega-screen .menubar {
+  position: absolute; top: 0; left: 0; right: 0; height: 24px; z-index: 50; padding: 0 10px 0 16px;
+  display: flex; align-items: center; gap: 20px; color: #fff; font-size: 13px;
+  background: #00000024; backdrop-filter: blur(30px) saturate(1.6);
+}
+.mega-screen .menubar svg.apple { width: 14px; height: 17px; margin-top: -2px; }
+.mega-screen .menubar b { font-weight: 700; }
+.mega-screen .menubar .status { margin-left: auto; display: flex; align-items: center; gap: 16px; }
+.mega-screen .menubar svg { width: 16px; height: 16px; fill: none; stroke: #fff; stroke-width: 1.6; display: block; }
+.mega-screen .menubar .space { background: #ffffff33; border-radius: 4px; padding: 1px 7px; font-weight: 600; font-size: 12px; }
+
+/* ---- Dock ---- */
+.mega-screen .dock {
+  position: absolute; z-index: 40; left: 50%; bottom: 6px; transform: translateX(-50%);
+  display: flex; align-items: flex-end; gap: 8px; padding: 6px 8px 8px; border-radius: 20px;
+  background: #ffffff3d; backdrop-filter: blur(30px) saturate(1.6);
+  box-shadow: inset 0 0 0 1px #ffffff40, 0 10px 30px #0003;
+}
+.mega-screen .dock .sep { width: 1px; height: 46px; background: #ffffff59; margin: 0 4px 4px; }
+.mega-screen .dock i {
+  position: relative; display: grid; place-items: center; width: 50px; height: 50px; border-radius: 12px;
+  font: 700 22px/1 -apple-system, system-ui, sans-serif; font-style: normal; color: #fff;
+  box-shadow: 0 2px 6px #0003, inset 0 1px 0 #ffffff40;
+}
+.mega-screen .dock i.on::after { content: ""; position: absolute; bottom: -6px; left: 50%; margin-left: -2px; width: 4px; height: 4px; border-radius: 50%; background: #ffffffd9; }
+/* App icon tiles: made-up marks, not the real logos. */
+.mega-screen .ic-finder { background: linear-gradient(90deg, #5ec2f7 50%, #e6f3fb 50%); color: #1b5fa0 !important; }
+.mega-screen .ic-chrome { background: conic-gradient(from 30deg, #e94235 0 120deg, #f7b500 0 240deg, #34a853 0); }
+.mega-screen .ic-chrome::before { content: ""; width: 20px; height: 20px; border-radius: 50%; background: #4285f4; box-shadow: 0 0 0 4px #fff; }
+.mega-screen .ic-safari { background: radial-gradient(circle, #fff 0 52%, transparent 53%), linear-gradient(160deg, #3fb2ff, #1468d8); color: #1468d8 !important; font-size: 26px !important; }
+.mega-screen .ic-iterm { background: linear-gradient(160deg, #3a3d44, #121316); font: 700 15px/1 "SF Mono", ui-monospace, monospace !important; color: #6dfc78 !important; }
+.mega-screen .ic-music { background: linear-gradient(160deg, #ff6b7d, #f1213d); }
+.mega-screen .ic-figma { background: #1e1e1e; }
+.mega-screen .ic-figma::before { content: ""; width: 18px; height: 28px; border-radius: 9px; background: linear-gradient(#f24e1e 0 33%, #a259ff 33% 66%, #0acf83 66%); box-shadow: 10px 0 0 #1abcfe; transform: translateX(-5px); }
+.mega-screen .ic-notes { background: linear-gradient(#fbd34d 0 24%, #fff 24%); color: #c9a227 !important; font-size: 18px !important; }
+.mega-screen .ic-slack { background: #fff; color: #4a154b !important; font-size: 26px !important; }
+.mega-screen .ic-settings { background: radial-gradient(circle, #8e8e93 0 30%, #d1d1d6 31% 60%, #8e8e93 61%); }
+.mega-screen .ic-trash { background: #ffffff33; color: #fff !important; font-size: 20px !important; }
+
+/* ---- windows ---- */
+.mega-screen .win {
+  position: absolute; border-radius: 10px; overflow: hidden; background: #fff;
+  box-shadow: 0 0 0 0.5px #0000005c, 0 24px 60px #00000052, 0 6px 16px #0000002e;
+}
+.mega-screen .win.back { box-shadow: 0 0 0 0.5px #0000004d, 0 14px 40px #00000040; }
+.mega-screen .lights { display: flex; gap: 8px; flex: none; }
+.mega-screen .lights i { width: 12px; height: 12px; border-radius: 50%; display: block; box-shadow: inset 0 0 0 0.5px #0000002e; }
+.mega-screen .lights i:nth-child(1) { background: #ff5f57; } .lights i:nth-child(2) { background: #febc2e; } .lights i:nth-child(3) { background: #28c840; }
+.mega-screen .win.back .lights i { background: #cdcdcd; }
+.mega-screen .win.dark.back .lights i { background: #4a4a4c; }
+
+/* Chrome: tab strip, toolbar with omnibox and profile, then the page. */
+.mega-screen .chrome .strip { height: 38px; display: flex; align-items: flex-end; gap: 0; padding: 0 8px 0 12px; background: #dee1e6; position: relative; }
+.mega-screen .chrome.back .strip { background: #e8eaed; }
+.mega-screen .chrome .strip .lights { position: absolute; left: 13px; top: 13px; }
+.mega-screen .chrome .strip .tabs { display: flex; margin-left: 66px; min-width: 0; flex: 1; }
+.mega-screen .tab {
+  position: relative; display: flex; align-items: center; gap: 8px; height: 30px; padding: 0 10px; width: 210px; min-width: 0;
+  border-radius: 9px 9px 0 0; font-size: 12px; color: #3c4043;
+}
+.mega-screen .tab + .tab::before { content: ""; position: absolute; left: 0; top: 8px; height: 14px; width: 1px; background: #9aa0a6; }
+.mega-screen .tab.on + .tab::before, .mega-screen .tab.on::before { display: none; }
+.mega-screen .tab span { flex: 1; min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.mega-screen .tab.on { background: #fff; }
+.mega-screen .tab .x { color: #5f6368; font-size: 12px; }
+.mega-screen .fav { width: 16px; height: 16px; border-radius: 4px; flex: none; display: grid; place-items: center; font: 700 10px/1 -apple-system, system-ui; color: #fff; }
+.mega-screen .chrome .strip .plus { color: #5f6368; font-size: 18px; padding: 0 10px 6px; }
+.mega-screen .chrome .bar { height: 40px; display: flex; align-items: center; gap: 14px; padding: 0 12px; background: #fff; border-bottom: 1px solid #dadce0; color: #5f6368; }
+.mega-screen .chrome .bar svg { width: 16px; height: 16px; fill: none; stroke: #5f6368; stroke-width: 1.8; flex: none; }
+.mega-screen .omni { flex: 1; height: 28px; border-radius: 14px; background: #f1f3f4; display: flex; align-items: center; gap: 8px; padding: 0 14px; font-size: 13px; color: #202124; min-width: 0; white-space: nowrap; overflow: hidden; }
+.mega-screen .omni .dim { color: #5f6368; }
+.mega-screen .avatar { width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center; color: #fff; font: 700 11px/1 -apple-system, system-ui; flex: none; }
+
+/* Safari: one toolbar with the address field, then a row of equal tabs. */
+.mega-screen .safari .bar { height: 52px; display: flex; align-items: center; gap: 16px; padding: 0 16px; background: #f6f5f4; color: #6e6e73; }
+.mega-screen .safari.back .bar { background: #fbfbfa; }
+.mega-screen .safari .bar svg { width: 18px; height: 18px; fill: none; stroke: #6e6e73; stroke-width: 1.7; flex: none; }
+.mega-screen .safari .addr { flex: 1; max-width: 460px; margin: 0 auto; height: 30px; border-radius: 8px; background: #e9e8e6; display: flex; align-items: center; justify-content: center; gap: 6px; font-size: 13px; color: #1d1d1f; }
+.mega-screen .safari .tabs { display: flex; height: 30px; background: #e6e5e3; border-top: 1px solid #d6d5d2; border-bottom: 1px solid #d6d5d2; }
+.mega-screen .safari .tabs div { flex: 1; min-width: 0; display: flex; align-items: center; justify-content: center; gap: 7px; font-size: 12px; color: #4a4a4f; border-right: 1px solid #d6d5d2; padding: 0 10px; white-space: nowrap; overflow: hidden; }
+.mega-screen .safari .tabs div span { overflow: hidden; text-overflow: ellipsis; }
+.mega-screen .safari .tabs div.on { background: #f6f5f4; color: #1d1d1f; font-weight: 500; }
+
+/* iTerm2: dark title bar, tab row, then the shell. */
+.mega-screen .win.dark { background: #1c1c1e; }
+.mega-screen .iterm .title { height: 28px; display: flex; align-items: center; padding: 0 12px; background: #2b2b2e; color: #c7c7cc; font-size: 12.5px; font-weight: 600; }
+.mega-screen .iterm .title span { flex: 1; text-align: center; margin-right: 52px; }
+.mega-screen .iterm .tabs { display: flex; height: 26px; background: #232326; border-bottom: 1px solid #000; }
+.mega-screen .iterm .tabs div { flex: 1; display: flex; align-items: center; justify-content: center; font-size: 11.5px; color: #8e8e93; border-right: 1px solid #000; }
+.mega-screen .iterm .tabs div.on { background: #3a3a3e; color: #f2f2f7; }
+.mega-screen .iterm pre { margin: 0; padding: 10px 12px; font: 12.5px/1.55 "SF Mono", ui-monospace, Menlo, monospace; color: #e5e5ea; white-space: pre; }
+.mega-screen .iterm pre .p { color: #7ee787; } .iterm pre .d { color: #8b949e; } .iterm pre .w { color: #f2cc60; } .iterm pre .e { color: #ff7b72; } .iterm pre .b { color: #79c0ff; }
+
+/* A plain title bar, for Music, Figma, Notes and Slack. */
+.mega-screen .titlebar { height: 28px; display: flex; align-items: center; padding: 0 12px; background: #ececec; font-size: 12.5px; font-weight: 600; color: #4a4a4f; }
+.mega-screen .titlebar span { flex: 1; text-align: center; margin-right: 52px; }
+
+/* ---- page contents ---- */
+.mega-screen .page { position: absolute; left: 0; right: 0; bottom: 0; overflow: hidden; background: #fff; }
+
+/* GitHub pull request */
+.mega-screen .gh-top { height: 44px; background: #f6f8fa; border-bottom: 1px solid #d0d7de; display: flex; align-items: center; gap: 10px; padding: 0 18px; font-size: 13px; color: #57606a; }
+.mega-screen .gh-top b { color: #0969da; font-weight: 600; }
+.mega-screen .gh-head { padding: 16px 24px 0; }
+.mega-screen .gh-head h2 { margin: 0; font: 400 24px/1.25 -apple-system, system-ui; color: #1f2328; }
+.mega-screen .gh-head h2 span { color: #59636e; }
+.mega-screen .gh-state { display: inline-flex; align-items: center; gap: 6px; margin: 10px 8px 12px 0; padding: 5px 12px; border-radius: 16px; background: #1f883d; color: #fff; font-size: 13px; font-weight: 600; }
+.mega-screen .gh-meta { font-size: 13px; color: #59636e; }
+.mega-screen .gh-tabs { display: flex; gap: 20px; padding: 0 24px; border-bottom: 1px solid #d0d7de; font-size: 13px; color: #59636e; }
+.mega-screen .gh-tabs span { padding: 10px 0; }
+.mega-screen .gh-tabs span.on { color: #1f2328; font-weight: 600; box-shadow: inset 0 -2px #fd8c73; }
+.mega-screen .diff { margin: 14px 24px; border: 1px solid #d0d7de; border-radius: 6px; overflow: hidden; font: 12px/1.6 "SF Mono", ui-monospace, monospace; }
+.mega-screen .diff .f { background: #f6f8fa; padding: 7px 12px; border-bottom: 1px solid #d0d7de; color: #1f2328; font-family: -apple-system, system-ui; font-size: 12.5px; font-weight: 600; }
+.mega-screen .diff div { padding: 0 12px; white-space: pre; color: #1f2328; }
+.mega-screen .diff .del { background: #ffebe9; } .diff .add { background: #dafbe1; } .diff .hunk { background: #ddf4ff; color: #59636e; }
+
+/* Google Flights */
+.mega-screen .fl { padding: 18px 26px; }
+.mega-screen .fl h3 { margin: 0 0 12px; font: 400 22px -apple-system, system-ui; color: #202124; }
+.mega-screen .fl .row { display: grid; grid-template-columns: 34px 1fr 120px 90px; align-items: center; gap: 12px; padding: 12px 6px; border-bottom: 1px solid #e8eaed; font-size: 13px; color: #3c4043; }
+.mega-screen .fl .row b { color: #202124; } .fl .row .pr { color: #188038; font-weight: 600; text-align: right; }
+
+/* Gmail */
+.mega-screen .gm { display: flex; height: 100%; }
+.mega-screen .gm .nav { width: 190px; padding: 12px 10px; background: #f8fafd; font-size: 13px; color: #444746; }
+.mega-screen .gm .nav .compose { display: inline-block; margin: 4px 0 14px 6px; padding: 14px 20px; border-radius: 16px; background: #c2e7ff; color: #001d35; font-weight: 600; }
+.mega-screen .gm .nav div { padding: 6px 14px; border-radius: 16px; }
+.mega-screen .gm .nav div.on { background: #d3e3fd; font-weight: 700; color: #001d35; }
+.mega-screen .gm .list { flex: 1; }
+.mega-screen .gm .mail { display: grid; grid-template-columns: 170px 1fr 60px; gap: 12px; padding: 9px 16px; border-bottom: 1px solid #f1f3f4; font-size: 13px; color: #444746; }
+.mega-screen .gm .mail.u { color: #1f1f1f; font-weight: 700; background: #fff; }
+.mega-screen .gm .mail span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.mega-screen .gm .mail .t { text-align: right; font-size: 12px; }
+.mega-screen .gm .search { margin: 10px 16px; height: 40px; border-radius: 20px; background: #e9eef6; display: flex; align-items: center; padding: 0 18px; color: #444746; font-size: 14px; }
+
+/* Docs page: sidebar and article */
+.mega-screen .docs { display: flex; height: 100%; }
+.mega-screen .docs .side { width: 210px; padding: 18px 16px; border-right: 1px solid #eaeaea; font-size: 13px; color: #666; }
+.mega-screen .docs .side div { padding: 4px 0; } .docs .side div.on { color: #0070f3; font-weight: 600; }
+.mega-screen .docs .side h5 { margin: 12px 0 4px; font-size: 12px; color: #111; }
+.mega-screen .docs article { flex: 1; padding: 24px 32px; }
+.mega-screen .docs h1 { margin: 0 0 10px; font: 700 28px/1.2 -apple-system, system-ui; color: #111; }
+.mega-screen .docs p { margin: 0 0 12px; font-size: 14px; line-height: 1.6; color: #444; }
+.mega-screen .docs pre { background: #111; color: #e6e6e6; border-radius: 8px; padding: 12px 14px; font: 12.5px/1.6 "SF Mono", ui-monospace, monospace; margin: 0; }
+
+/* Hacker News */
+.mega-screen .hn-top { background: #ff6600; height: 26px; display: flex; align-items: center; gap: 10px; padding: 0 8px; font: 13px Verdana, Geneva, sans-serif; color: #000; }
+.mega-screen .hn-top b { border: 1px solid #fff; color: #fff; padding: 0 4px; }
+.mega-screen .hn { background: #f6f6ef; padding: 6px 8px; font: 13px/1.3 Verdana, Geneva, sans-serif; color: #000; height: 100%; }
+.mega-screen .hn li { margin: 0 0 7px 24px; }
+.mega-screen .hn li small { display: block; font-size: 10.5px; color: #828282; }
+.mega-screen .hn ol { margin: 4px 0; padding: 0; }
+
+/* Apple developer docs */
+.mega-screen .adoc { padding: 26px 34px; }
+.mega-screen .adoc small { color: #6e6e73; font-size: 12px; }
+.mega-screen .adoc h1 { margin: 4px 0 12px; font: 700 30px -apple-system, system-ui; color: #1d1d1f; }
+.mega-screen .adoc p { font-size: 15px; line-height: 1.55; color: #333; margin: 0 0 14px; }
+.mega-screen .adoc pre { background: #f5f5f7; border-radius: 10px; padding: 14px; font: 13px/1.55 "SF Mono", ui-monospace, monospace; color: #1d1d1f; margin: 0; }
+.mega-screen .adoc pre .k { color: #ad3da4; } .adoc pre .t { color: #3e8087; }
+
+/* Music */
+.mega-screen .music { display: flex; height: 100%; }
+.mega-screen .music .side { width: 190px; background: #f3f2f2; padding: 12px 10px; font-size: 13px; color: #1d1d1f; }
+.mega-screen .music .side h6 { margin: 12px 8px 4px; font-size: 11px; color: #8e8e93; font-weight: 600; }
+.mega-screen .music .side div { padding: 5px 8px; border-radius: 6px; } .music .side div.on { background: #e3e2e2; }
+.mega-screen .music .main { flex: 1; padding: 0 22px; }
+.mega-screen .music .player { height: 52px; display: flex; align-items: center; gap: 18px; color: #1d1d1f; font-size: 18px; }
+.mega-screen .music .lcd { flex: 1; max-width: 360px; margin: 0 auto; height: 38px; border-radius: 6px; background: #f2f1f1; display: flex; align-items: center; gap: 10px; padding: 0 8px; font-size: 12px; }
+.mega-screen .music .lcd i { width: 30px; height: 30px; border-radius: 4px; background: linear-gradient(135deg, #f5a623, #d0021b); }
+.mega-screen .music h2 { margin: 6px 0 12px; font: 700 26px -apple-system, system-ui; }
+.mega-screen .music .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.mega-screen .music .grid div { aspect-ratio: 1; border-radius: 8px; }
+.mega-screen .music .grid div:nth-child(1) { background: linear-gradient(135deg, #f7971e, #ffd200); }
+.mega-screen .music .grid div:nth-child(2) { background: linear-gradient(135deg, #1d2b64, #f8cdda); }
+.mega-screen .music .grid div:nth-child(3) { background: linear-gradient(135deg, #11998e, #38ef7d); }
+.mega-screen .music .grid div:nth-child(4) { background: linear-gradient(135deg, #8e2de2, #4a00e0); }
+.mega-screen .music .grid div:nth-child(5) { background: linear-gradient(135deg, #ee0979, #ff6a00); }
+.mega-screen .music .grid div:nth-child(6) { background: linear-gradient(135deg, #000428, #004e92); }
+.mega-screen .music .grid div:nth-child(7) { background: linear-gradient(135deg, #f953c6, #b91d73); }
+.mega-screen .music .grid div:nth-child(8) { background: linear-gradient(135deg, #43cea2, #185a9d); }
+
+/* Figma */
+.mega-screen .figma { background: #e5e5e5; height: 100%; display: flex; flex-direction: column; }
+.mega-screen .figma .top { height: 40px; background: #2c2c2c; display: flex; align-items: center; gap: 16px; padding: 0 14px; color: #fff; font-size: 12px; }
+.mega-screen .figma .top .name { margin: 0 auto; color: #fff; }
+.mega-screen .figma .top .share { background: #0d99ff; border-radius: 6px; padding: 5px 12px; font-weight: 600; }
+.mega-screen .figma .body { flex: 1; display: flex; }
+.mega-screen .figma .layers, .mega-screen .figma .props { width: 200px; background: #fff; border-right: 1px solid #e6e6e6; padding: 10px 12px; font-size: 11.5px; color: #333; }
+.mega-screen .figma .props { border-right: 0; border-left: 1px solid #e6e6e6; }
+.mega-screen .figma .layers div, .mega-screen .figma .props div { padding: 4px 0; }
+.mega-screen .figma .layers b, .mega-screen .figma .props b { display: block; font-size: 11px; margin: 4px 0 6px; }
+.mega-screen .figma .canvas { flex: 1; position: relative; }
+.mega-screen .figma .frame { position: absolute; background: #fff; border-radius: 10px; box-shadow: 0 1px 3px #0002; }
+.mega-screen .figma .frame::before { content: attr(data-name); position: absolute; top: -16px; left: 0; font-size: 10.5px; color: #777; }
+.mega-screen .figma .frame i { display: block; margin: 12px; height: 10px; border-radius: 5px; background: #e8e8ea; }
+.mega-screen .figma .frame i.btn { height: 30px; background: #0d99ff; border-radius: 8px; }
+.mega-screen .figma .frame i.img { height: 80px; background: linear-gradient(135deg, #ffd6a5, #ffadad); border-radius: 8px; }
+.mega-screen .figma .sel { outline: 2px solid #0d99ff; }
+
+/* Notes */
+.mega-screen .notes { display: flex; height: 100%; }
+.mega-screen .notes .folders { width: 170px; background: #efefec; padding: 12px 10px; font-size: 13px; }
+.mega-screen .notes .folders h6 { margin: 6px 8px 4px; font-size: 11px; color: #8e8e93; }
+.mega-screen .notes .folders div { padding: 5px 8px; border-radius: 6px; } .notes .folders div.on { background: #e2c34d; color: #1d1d1f; font-weight: 600; }
+.mega-screen .notes .list { width: 220px; border-right: 1px solid #e5e5e5; padding: 10px 0; font-size: 12.5px; }
+.mega-screen .notes .list div { padding: 8px 14px; border-bottom: 1px solid #eee; }
+.mega-screen .notes .list div b { display: block; font-size: 13px; } .notes .list div span { color: #8e8e93; }
+.mega-screen .notes .list div.on { background: #fbe9a9; }
+.mega-screen .notes .text { flex: 1; padding: 18px 26px; font-size: 14px; line-height: 1.6; color: #1d1d1f; }
+.mega-screen .notes .text h2 { margin: 0 0 8px; font: 700 22px -apple-system, system-ui; }
+
+/* Slack */
+.mega-screen .slack { display: flex; height: 100%; }
+.mega-screen .slack .side { width: 200px; background: #3f0e40; color: #cfc3cf; padding: 12px 0; font-size: 13.5px; }
+.mega-screen .slack .side h4 { margin: 0 16px 12px; color: #fff; font-size: 15px; }
+.mega-screen .slack .side div { padding: 3px 16px; } .slack .side div.on { background: #1164a3; color: #fff; }
+.mega-screen .slack .side h6 { margin: 12px 16px 4px; font-size: 12px; color: #cfc3cfb3; font-weight: 600; }
+.mega-screen .slack .main { flex: 1; display: flex; flex-direction: column; }
+.mega-screen .slack .head { height: 44px; border-bottom: 1px solid #e8e8e8; display: flex; align-items: center; padding: 0 18px; font-weight: 800; font-size: 15px; }
+.mega-screen .slack .msg { display: flex; gap: 10px; padding: 8px 18px; font-size: 14px; }
+.mega-screen .slack .msg i { width: 36px; height: 36px; border-radius: 6px; flex: none; }
+.mega-screen .slack .msg b { font-size: 14px; } .slack .msg small { color: #888; font-size: 11.5px; margin-left: 6px; }
+.mega-screen .slack .msg p { margin: 2px 0 0; color: #1d1c1d; }
+
+.mega-screen [data-menu-items] { display: contents; }
+/* /mega/: the animation alone at full size, for rendering stills. */
+.mega-page .nav, .mega-page .foot, .mega-page .skip { display: none; }
+.mega-page .mega-stage { border-radius: 0; box-shadow: none; }
+
+/* A silver laptop around the screen: black bezel with the notch, an aluminium rim, then the
+   hinge, a flat base with brushed metal and a thumb cutout, and its shadow on the ground. */
+.mbp { position: relative; max-width: 1000px; margin: 0 auto; }
+.mbp-lid {
+  position: relative; background: #0b0b0c; padding: 1.9% 1.9% 2.4%; border-radius: 2.8% / 4.4%;
+  box-shadow: 0 0 0 1.5px #1a1a1c, 0 0 0 4px #c9cacd, 0 0 0 5px #a3a4a8;
+}
+.mbp-lid .mega-stage { border-radius: 0.6% / 1%; box-shadow: none; }
+.mbp-notch { position: absolute; z-index: 70; top: 0; left: 50%; width: 11.5%; height: 3.3%; transform: translateX(-50%); background: #0b0b0c; border-radius: 0 0 8px 8px; }
+.mbp-hinge { height: 0.7%; min-height: 4px; margin: 0 1.2%; background: linear-gradient(#5a5b5f, #2b2c2f); }
+.mbp-base {
+  position: relative; height: 0; padding-bottom: 2.5%; margin: 0 -1.6%;
+  border-radius: 2px 2px 14px 14px / 2px 2px 70% 70%;
+  background: linear-gradient(180deg, #f3f3f4 0%, #dcdde0 16%, #c6c7ca 52%, #a6a7ab 80%, #7d7e82 100%);
+  box-shadow: inset 0 1px 0 #fff, inset 0 -2px 3px #00000026, 0 1px 0 #6e6f73;
+}
+.mbp-base::before {
+  content: ""; position: absolute; inset: 0; border-radius: inherit;
+  background: repeating-linear-gradient(90deg, #ffffff0a 0 1px, transparent 1px 3px, #0000000a 3px 4px, transparent 4px 7px);
+}
+.mbp-base::after {
+  content: ""; position: absolute; top: 0; left: 50%; width: 13%; height: 40%; transform: translateX(-50%);
+  border-radius: 0 0 14px 14px; background: linear-gradient(#9fa0a4, #c4c5c8 70%, #d9dadc); box-shadow: inset 0 2px 3px #00000033;
+}
+.mbp-ground { height: 26px; margin: -4px 2% 0; background: radial-gradient(50% 60% at 50% 0%, #00000059, transparent 70%); }
+
+/* The heading and text above the animation, one part at a time. They share one grid cell so
+   the page doesn't move as they change. */
+.mega-copy { display: grid; text-align: center; max-width: 820px; margin: 0 auto; padding-bottom: clamp(24px, 4vw, 48px); }
+.mega-copy > div { grid-area: 1 / 1; opacity: 0; transition: opacity .6s ease; }
+.mega-copy > div.on { opacity: 1; }
+.mega-copy .lede { margin-left: auto; margin-right: auto; }
+@media (prefers-reduced-motion: reduce) { .mega-copy > div { transition: none; } }
+.mega-page .mega-copy, .mega-page .mbp-notch, .mega-page .mbp-hinge, .mega-page .mbp-base, .mega-page .mbp-ground { display: none; }
+.mega-page .mbp { max-width: none; }
+.mega-page .mbp-lid { padding: 0; border-radius: 0; box-shadow: none; }
+
+/* Three dots under the screen, one per part: the current one stretches and fills as its part
+   plays; clicking one jumps there. */
+.mega-dots { display: flex; justify-content: center; gap: 10px; margin: clamp(28px, 3.5vw, 44px) 0 clamp(18px, 2.4vw, 28px); }
+.mega-dots button {
+  position: relative; width: 10px; height: 10px; padding: 0; border: 0; border-radius: 5px; overflow: hidden;
+  background: var(--line-2); cursor: pointer; transition: width .3s ease;
+}
+.mega-dots button::before { content: ""; position: absolute; inset: -10px; }
+.mega-dots button[aria-current] { width: 48px; }
+.mega-dots button span { position: absolute; left: 0; top: 0; bottom: 0; width: 0; background: var(--accent); }
+.mega-dots button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.mega-page .mega-dots { display: none; }
+@media (prefers-reduced-motion: reduce) { .mega-dots button { transition: none; } }
+
+/* ‹ › beside the laptop, on screens wide enough to have room for them. Phones swipe instead. */
+.mega-arrow {
+  position: absolute; z-index: 5; top: 46%; width: 48px; height: 48px; margin-top: -24px; padding: 0;
+  display: none; place-items: center; border-radius: 50%; cursor: pointer;
+  background: var(--card); color: var(--ink); border: 1px solid var(--line-2); box-shadow: var(--shadow);
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+.mega-arrow svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+.mega-arrow:hover { transform: scale(1.06); box-shadow: var(--shadow-lg); }
+.mega-arrow:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.mega-arrow.prev { left: -84px; }
+.mega-arrow.next { right: -84px; }
+@media (min-width: 1180px) { .mega-arrow { display: grid; } }
+.mega-page .mega-arrow { display: none; }
+.mbp { touch-action: pan-y; }

@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Back to the exact window · Window Switcher</title>
+<meta name="description" content="Window Switcher remembers which window each app had in focus when you left it. Choose the app again and you get that window, even on another desktop, not whichever one macOS finds first.">
+<meta property="og:title" content="Back to the exact window · Window Switcher">
+<meta property="og:description" content="Window Switcher remembers which window each app had in focus when you left it. Choose the app again and you get that window, even on another desktop, not whichever one macOS finds first.">
+<link rel="icon" href="../../images/icon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Instrument+Sans:wght@400..700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../mega.css">
+</head>
+<body class="">
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="nav-in">
+    <a class="brand" href="../../">
+      <img src="../../images/icon.png" alt="" width="28" height="28">
+      <span>Window Switcher</span>
+    </a>
+    <a class="btn btn-sm" href="../../#get">Download</a>
+  </div>
+</header>
+
+<main id="main">
+
+
+<section class="fhero">
+  <div class="wrap">
+    <p class="crumbs"><a href="../">Features</a> / Back to the exact window</p>
+    <span class="eyebrow">Back to the exact window</span>
+    <h1>Go back to an app and you get the window you left.</h1>
+    <p class="lede">Not whichever of its windows happens to be on this desktop. Window Switcher remembers the window each app had in focus when you left it, and choosing the app brings that one back, on any Space or screen.</p>
+    <p class="speed-note">● <kbd>⌥</kbd> <kbd>Tab</kbd> ↩ is all it takes</p>
+  </div>
+</section>
+
+<section class="band tint">
+  <div class="wrap">
+    <div class="sw-desk short">
+      <div class="sw-panel">
+        <div class="sw-cols">
+          <div class="sw-col">
+            <div class="sw-group">
+              <div class="sw-app"><i class="sw-icon i2">&gt;_</i><span>Terminal</span><span class="sw-keys"><b>T</b></span></div>
+              <div class="sw-win sel"><span>server — npm run dev</span><i class="sw-space" title="On another desktop">⧉</i><span class="sw-keys"><b>T</b><b>A</b></span></div>
+              <div class="sw-win"><span>scratch — zsh</span><span class="sw-keys"><b>T</b><b>B</b></span></div>
+            </div>
+            <div class="sw-group">
+              <div class="sw-app"><i class="sw-icon i1">C</i><span>Code</span><span class="sw-keys"><b>C</b></span></div>
+              <div class="sw-win"><span>session.ts — shop</span><i class="sw-space" title="On another desktop">⧉</i><span class="sw-keys"><b>C</b><b>A</b></span></div>
+              <div class="sw-win"><span>README.md — shop</span><i class="sw-space" title="On another desktop">⧉</i><span class="sw-keys"><b>C</b><b>B</b></span></div>
+            </div>
+          </div>
+          <div class="sw-col">
+            <div class="sw-group">
+              <div class="sw-app"><i class="sw-icon i3">G</i><span>Google Chrome</span><span class="sw-keys"><b>G</b></span></div>
+              <div class="sw-win"><span>Route Handlers · Docs</span><span class="sw-keys"><b>G</b><b>A</b></span></div>
+              <div class="sw-win"><span>Sentry · shop-api</span><i class="sw-space" title="On another desktop">⧉</i><span class="sw-keys"><b>G</b><b>B</b></span></div>
+            </div>
+            <div class="sw-group">
+              <div class="sw-app"><i class="sw-icon i4">S</i><span>Slack</span><span class="sw-keys"><b>S</b></span></div>
+              <div class="sw-win"><span>#shop-launch</span><i class="sw-space" title="On another desktop">⧉</i></div>
+            </div>
+          </div>
+        </div>
+        <div class="sw-hint">Press a shortcut · arrow keys or mouse to choose, ↩ to switch · esc close</div>
+      </div>
+    </div>
+    <p class="meta center">Opened from Chrome on Desktop 2. "scratch — zsh" is right here, but you came from the server window on Desktop 1, so that's the row selected.</p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <span class="eyebrow">What macOS does</span>
+        <h2><kbd data-label="command">⌘</kbd> <kbd>Tab</kbd> goes back to the app, not the window.</h2>
+        <p class="lede">You're in Terminal on Desktop 1 watching <code>npm run dev</code>. The session API throws, so you <kbd>⌘</kbd> <kbd>Tab</kbd> to Chrome on Desktop 2 to read the docs. Then <kbd>⌘</kbd> <kbd>Tab</kbd> back to Terminal.</p>
+        <p>Desktop 2 has a Terminal window too, so that's the one macOS gives you. Your server is still on Desktop 1. Now you're in Mission Control (<kbd>⌃</kbd> <kbd>↑</kbd>) or App Exposé (<kbd>⌃</kbd> <kbd>↓</kbd>), hovering over thumbnails to find it. What a pain.</p>
+      </div>
+      <div class="media-wrap"><figure class="media bare"><img src="../../images/story/problem-3-wrong-window.png" alt="Desktop 2 after Command-Tab back to Terminal: the scratch zsh window is in front of Chrome, and a note says the terminal you were using is on Desktop 1" loading="lazy"></figure></div>
+    </div>
+
+    <div class="split flip">
+      <div>
+        <span class="eyebrow">What Window Switcher does</span>
+        <h2>It remembers the window each app had in focus.</h2>
+        <p class="lede">When you leave an app, Window Switcher notes which of its windows was focused. Choosing that app later brings back that exact window, and its active tab when <a href="../tabs/">tabs</a> are listed, even on another Space or screen.</p>
+        <ul class="checks">
+          <li><strong>The switcher opens on that window's row.</strong> So <kbd>⌥</kbd> <kbd>Tab</kbd> <kbd>↩</kbd> takes you straight back.</li>
+          <li><strong>Pressing the app's key selects it too.</strong> <kbd>T</kbd> then <kbd>↩</kbd>, or <kbd>T</kbd> <kbd>A</kbd> by its letter.</li>
+          <li><strong>Clicking the app's name</strong> goes to it as well.</li>
+        </ul>
+      </div>
+      <div class="media-wrap"><figure class="media bare"><img src="../../images/story/fix-1-switcher.png" alt="The switcher open over Chrome on Desktop 2, with Terminal's server window on Desktop 1 selected" loading="lazy"></figure></div>
+    </div>
+
+    <div class="split">
+      <div>
+        <span class="eyebrow">The result</span>
+        <h2>Back on Desktop 1, in the server window.</h2>
+        <p class="lede">macOS switches Space and the window you left comes to the front, logs and all. No Mission Control, no hunting.</p>
+        <p>It's event-driven: macOS says when an app stops being the active one, and Window Switcher asks it which window had focus. Nothing polls.</p>
+      </div>
+      <div class="media-wrap"><figure class="media bare"><img src="../../images/story/fix-3-back.png" alt="Back on Desktop 1 with the server Terminal window in front, showing the npm run dev output" loading="lazy"></figure></div>
+    </div>
+  </div>
+</section>
+
+<section class="band tint">
+  <div class="wrap narrow">
+    <div class="head">
+      <span class="eyebrow">Settings</span>
+      <h2>Nothing to set.</h2>
+      <p class="lede">It's how choosing an app always works, once Accessibility is on.</p>
+    </div>
+    <div class="settings-list">
+      <div><div><b>Accessibility</b><span>Lets Window Switcher see which window an app had in focus, and bring it to the front.</span></div><em>Asked on first launch</em></div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap narrow">
+    <div class="head">
+      <span class="eyebrow">FAQ</span>
+      <h2>Questions.</h2>
+    </div>
+    <div class="faq">
+      <details><summary>What if I closed that window?</summary><p>Then there's nothing to go back to, and you get the app's frontmost window, the way macOS would do it.</p></details>
+      <details><summary>Does it work with <kbd>⌘</kbd> <kbd>Tab</kbd>?</summary><p>Yes, if you've set <kbd>⌘</kbd> <kbd>Tab</kbd> to open Window Switcher. See <a href="../command-tab/">Replace <kbd>⌘</kbd> <kbd>Tab</kbd></a>. The macOS switcher itself still behaves the way it always has.</p></details>
+      <details><summary>Does it keep a history of what I do?</summary><p>No. It keeps one window per running app, in memory, and forgets it when the app quits.</p></details>
+      <details><summary>Does it work across screens?</summary><p>Yes. The window comes forward on whichever screen and Space it's on.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="band tint">
+  <div class="wrap">
+    <nav class="pager" aria-label="More features">
+      <a href="../every-space/"><small>← Previous</small>Every Space</a>
+      <a href="../layout/"><small>Next →</small>Columns that fit your screen</a>
+    </nav>
+  </div>
+</section>
+
+<section class="cta" id="get">
+  <div class="wrap narrow center">
+    <h2>Download Window Switcher</h2>
+    <p class="lede">Free for macOS 13 or later. Install it and press <kbd>⌥</kbd> <kbd>Tab</kbd>.</p>
+    <a class="btn btn-lg" id="download" href="https://github.com/parleer/window-switcher/releases/latest" data-fallback="https://github.com/parleer/window-switcher/releases/latest">Download Window Switcher for Mac</a>
+    <p class="meta" id="meta">macOS 13 Ventura or later · Apple silicon and Intel</p>
+  </div>
+</section>
+
+
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <div class="foot-brand">
+      <a class="brand" href="../../">
+        <img src="../../images/icon.png" alt="" width="28" height="28">
+        <span>Window Switcher</span>
+      </a>
+      <p>A free, keyboard-first window switcher for the Mac. Every window on every desktop, one or two keys away.</p>
+    </div>
+    <div class="foot-cols">
+      <div>
+        <h4>Window Switcher</h4>
+        <a href="../../#why">Why it exists</a>
+        <a href="https://github.com/parleer/window-switcher/releases">Release notes</a>
+        <a href="../../#get">Download</a>
+      </div>
+    </div>
+  </div>
+  <div class="foot-fine">
+    <p>Made by <a href="https://flyinghippo.com">Flying Hippo</a>. Free for macOS 13 Ventura or later, on Apple silicon and Intel. Signed and notarized by Apple. Not affiliated with Apple or Google; macOS and Chrome are their trademarks.</p>
+  </div>
+</footer>
+
+
+<script src="../../download.js"></script>
+<script src="../../site.js"></script>
+<script src="../../mega.js"></script>
+</body>
+</html>

@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mega hero preview · Window Switcher</title>
+<meta name="description" content="The mega hero animation at full size, for rendering stills. Not linked from the site.">
+<meta property="og:title" content="Mega hero preview · Window Switcher">
+<meta property="og:description" content="The mega hero animation at full size, for rendering stills. Not linked from the site.">
+<link rel="icon" href="../images/icon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Instrument+Sans:wght@400..700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../mega.css">
+</head>
+<body class="mega-page">
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="nav-in">
+    <a class="brand" href="../">
+      <img src="../images/icon.png" alt="" width="28" height="28">
+      <span>Window Switcher</span>
+    </a>
+    <a class="btn btn-sm" href="../#get">Download</a>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- The mega hero, played by js/mega.js from the script in site-src/mega/mega-hero.md. Built from
+     the drawn desktops by hand: windows carry data-win names (the script's C1, S2, I3…), rows carry
+     their desktop (for the "other desktop" icon) and what search matches (data-text). -->
+<div class="mbp">
+<button type="button" class="mega-arrow prev" data-step="-1" aria-label="Previous part"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+<button type="button" class="mega-arrow next" data-step="1" aria-label="Next part"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+<div class="mbp-lid">
+<div class="mega-stage" data-mega role="img" aria-label="Animated example on a Mac with two desktops full of windows: Option-Tab, i and f jump to an iTerm2 tab on Desktop 2; Option-Tab Return goes back; Option-Tab, slash and acme finds a Gmail inbox on Desktop 2; Option-Tab Return goes back again">
+  <div class="mbp-notch" aria-hidden="true"></div>
+  <div class="mega-screen instant">
+    <div class="mg-desk d1" data-desk="1">
+<!-- Music (back) -->
+  <div data-win="m1" class="win back" style="left:28px;top:45px;width:760px;height:517px">
+    <div class="music">
+      <div class="side">
+        <div class="lights" style="margin:2px 0 14px 4px"><i></i><i></i><i></i></div>
+        <div class="on">Listen Now</div><div>Browse</div><div>Radio</div>
+        <h6>Library</h6><div>Recently Added</div><div>Artists</div><div>Albums</div><div>Songs</div>
+        <h6>Playlists</h6><div>Deep Focus</div><div>Late Night Coding</div>
+      </div>
+      <div class="main">
+        <div class="player">⏮ ⏵ ⏭<div class="lcd"><i></i><div><b>Teardrop</b><br><span style="color:#8e8e93">Massive Attack — Mezzanine</span></div></div></div>
+        <h2>Listen Now</h2>
+        <div class="grid"><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- S1: Safari, 2 tabs -->
+  <div data-win="s1" class="win safari back" style="left:640px;top:52px;width:770px;height:550px">
+    <div class="bar"><div class="lights"><i></i><i></i><i></i></div>
+      <svg viewBox="0 0 18 18"><rect x="2" y="3" width="14" height="12" rx="2"/><path d="M7 3v12"/></svg>
+      <svg viewBox="0 0 18 18"><path d="M11 4 6 9l5 5"/></svg><svg viewBox="0 0 18 18" style="opacity:.4"><path d="m7 4 5 5-5 5"/></svg>
+      <div class="addr">🔒 developer.apple.com</div>
+      <svg viewBox="0 0 18 18"><path d="M9 2v10M5 6l4-4 4 4M3 11v4h12v-4"/></svg><svg viewBox="0 0 18 18"><path d="M9 3v12M3 9h12"/></svg>
+    </div>
+    <div class="tabs"><div class="on"><i class="fav" style="background:#1d1d1f"></i><span>SwiftUI | Apple Developer Documentation</span></div><div><i class="fav" style="background:#f05138">S</i><span>Swift Forums</span></div></div>
+    <div class="page" style="top:84px"><div class="adoc"><small>Framework</small><h1>SwiftUI</h1><p>Declare the user interface and behavior for your app on every platform.</p><pre><span class="k">struct</span> <span class="t">ContentView</span>: <span class="t">View</span> {
+    <span class="k">var</span> body: <span class="k">some</span> <span class="t">View</span> {
+        <span class="t">Text</span>("Hello, world!")
+    }
+}</pre></div></div>
+  </div>
+
+  <!-- I1: iTerm2, 2 tabs -->
+  <div data-win="i1" class="win dark iterm back" style="left:56px;top:382px;width:620px;height:418px">
+    <div class="title"><div class="lights"><i></i><i></i><i></i></div><span>zsh — ~/code/shop</span></div>
+    <div class="tabs"><div class="on">zsh — ~/code/shop</div><div>vim — session.ts</div></div>
+<pre><span class="d">~/code/shop</span> <span class="p">main</span> $ git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Changes not staged for commit:
+  <span class="e">modified:   lib/session.ts</span>
+  <span class="e">modified:   app/login/page.tsx</span>
+<span class="d">~/code/shop</span> <span class="p">main</span> $ ▌</pre>
+  </div>
+
+  <!-- C2: Chrome, Personal, 4 tabs -->
+  <div data-win="c2" class="win chrome back" style="left:520px;top:294px;width:860px;height:572px">
+    <div class="strip"><div class="lights"><i></i><i></i><i></i></div>
+      <div class="tabs">
+        <div class="tab on"><i class="fav" style="background:#4285f4">✈</i><span>Flights to Lisbon – Google Flights</span><span class="x">✕</span></div>
+        <div class="tab"><i class="fav" style="background:#f9ab00">☀</i><span>Weekend weather</span><span class="x">✕</span></div>
+        <div class="tab"><i class="fav" style="background:#a0522d">🍞</i><span>Sourdough starter – recipe</span><span class="x">✕</span></div>
+        <div class="tab"><i class="fav" style="background:#ff0000">▶</i><span>Watch later – YouTube</span><span class="x">✕</span></div>
+      </div><span class="plus">+</span></div>
+    <div class="bar"><svg viewBox="0 0 16 16"><path d="M10 3 5 8l5 5"/></svg><svg viewBox="0 0 16 16"><path d="m6 3 5 5-5 5"/></svg><svg viewBox="0 0 16 16"><path d="M13 8a5 5 0 1 1-1.5-3.6M13 2.5v3h-3"/></svg>
+      <div class="omni"><span class="dim">google.com/travel/flights</span></div><span class="avatar" style="background:#e37400">J</span></div>
+    <div class="page" style="top:78px"><div class="fl"><h3>Flights to Lisbon</h3>
+      <div class="row"><span>🛫</span><span><b>7:05 AM – 8:40 PM</b><br>TAP Air Portugal · Nonstop</span><span>8 hr 35 min</span><span class="pr">$612</span></div>
+      <div class="row"><span>🛫</span><span><b>5:30 PM – 7:15 AM+1</b><br>United · Nonstop</span><span>7 hr 45 min</span><span class="pr">$648</span></div>
+      <div class="row"><span>🛫</span><span><b>9:50 PM – 2:10 PM+1</b><br>Iberia · 1 stop MAD</span><span>11 hr 20 min</span><span class="pr">$541</span></div>
+      <div class="row"><span>🛫</span><span><b>6:15 PM – 11:05 AM+1</b><br>KLM · 1 stop AMS</span><span>12 hr 50 min</span><span class="pr">$577</span></div>
+    </div></div>
+  </div>
+
+  <!-- S2: Safari, 4 tabs -->
+  <div data-win="s2" class="win safari back" style="left:150px;top:118px;width:820px;height:594px">
+    <div class="bar"><div class="lights"><i></i><i></i><i></i></div>
+      <svg viewBox="0 0 18 18"><rect x="2" y="3" width="14" height="12" rx="2"/><path d="M7 3v12"/></svg>
+      <svg viewBox="0 0 18 18"><path d="M11 4 6 9l5 5"/></svg><svg viewBox="0 0 18 18" style="opacity:.4"><path d="m7 4 5 5-5 5"/></svg>
+      <div class="addr">news.ycombinator.com</div>
+      <svg viewBox="0 0 18 18"><path d="M9 2v10M5 6l4-4 4 4M3 11v4h12v-4"/></svg><svg viewBox="0 0 18 18"><path d="M9 3v12M3 9h12"/></svg>
+    </div>
+    <div class="tabs"><div class="on"><i class="fav" style="background:#ff6600">Y</i><span>Hacker News</span></div><div><i class="fav" style="background:#5200ff">V</i><span>The Verge</span></div><div><i class="fav" style="background:#da552f">P</i><span>Product Hunt</span></div><div><i class="fav" style="background:#ac130d">L</i><span>Lobsters</span></div></div>
+    <div class="page" style="top:84px"><div class="hn-top"><b>Y</b><strong>Hacker News</strong> new | past | comments | ask | show | jobs</div><div class="hn"><ol>
+      <li>Show HN: A keyboard-first window switcher for macOS <small>412 points by jpar 3 hours ago | 188 comments</small></li>
+      <li>The Unreasonable Effectiveness of Plain Text <small>287 points by dmw 5 hours ago | 96 comments</small></li>
+      <li>SQLite as an application file format <small>201 points by tptacek 6 hours ago | 77 comments</small></li>
+      <li>How we cut our CI time in half <small>154 points by ksen 2 hours ago | 41 comments</small></li>
+      <li>A visual guide to transformers (2025) <small>133 points by lyra 7 hours ago | 23 comments</small></li>
+      <li>Why I still use Make <small>98 points by mrk 1 hour ago | 64 comments</small></li>
+      <li>Designing a typeface for code <small>87 points by ana 4 hours ago | 19 comments</small></li>
+    </ol></div></div>
+  </div>
+
+  <!-- I2: iTerm2, 3 tabs -->
+  <div data-win="i2" class="win dark iterm back" style="left:830px;top:470px;width:580px;height:396px">
+    <div class="title"><div class="lights"><i></i><i></i><i></i></div><span>tests — npm test</span></div>
+    <div class="tabs"><div class="on">tests — npm test</div><div>git — log</div><div>htop</div></div>
+<pre>&gt; shop@2.4.0 test
+&gt; vitest run
+
+ <span class="p">✓</span> lib/session.test.ts <span class="d">(6 tests) 41ms</span>
+ <span class="p">✓</span> app/login.test.ts <span class="d">(4 tests) 88ms</span>
+ <span class="p">✓</span> app/cart.test.ts <span class="d">(9 tests) 63ms</span>
+
+ Test Files  <span class="p">3 passed</span> (3)
+      Tests  <span class="p">19 passed</span> (19)</pre>
+  </div>
+
+  <!-- C1: Chrome, Work, 3 tabs (front) -->
+  <div data-win="c1" class="win chrome" style="left:300px;top:89px;width:940px;height:715px">
+    <div class="strip"><div class="lights"><i></i><i></i><i></i></div>
+      <div class="tabs">
+        <div class="tab on"><i class="fav" style="background:#1f2328">⌥</i><span>Fix session lookup on login · Pull request #412 · shopfront/web</span><span class="x">✕</span></div>
+        <div class="tab"><i class="fav" style="background:#1f883d">▶</i><span>Actions · shopfront/web</span><span class="x">✕</span></div>
+        <div class="tab"><i class="fav" style="background:#7c3aed">◆</i><span>Staging dashboard</span><span class="x">✕</span></div>
+      </div><span class="plus">+</span></div>
+    <div class="bar"><svg viewBox="0 0 16 16"><path d="M10 3 5 8l5 5"/></svg><svg viewBox="0 0 16 16"><path d="m6 3 5 5-5 5"/></svg><svg viewBox="0 0 16 16"><path d="M13 8a5 5 0 1 1-1.5-3.6M13 2.5v3h-3"/></svg>
+      <div class="omni">github.com<span class="dim">/shopfront/web/pull/412/files</span></div><span class="avatar" style="background:#1a73e8">W</span></div>
+    <div class="page" style="top:78px">
+      <div class="gh-top"><b>shopfront</b> / <b>web</b> <span style="margin-left:auto">Code · Issues 14 · Pull requests 6 · Actions</span></div>
+      <div class="gh-head"><h2>Fix session lookup on login <span>#412</span></h2><span class="gh-state">⑂ Open</span><span class="gh-meta"><b>jpar</b> wants to merge 3 commits into <code>main</code> from <code>fix/session-lookup</code></span></div>
+      <div class="gh-tabs"><span>Conversation 4</span><span>Commits 3</span><span>Checks 3</span><span class="on">Files changed 2</span></div>
+      <div class="diff"><div class="f">lib/session.ts</div>
+        <div class="hunk">@@ -14,9 +14,11 @@ export async function getSession(req: Request) {</div>
+        <div>   const token = cookies(req).get("session")</div>
+        <div class="del">-  const session = await db.session.find(token)</div>
+        <div class="del">-  return session.user</div>
+        <div class="add">+  if (!token) return null</div>
+        <div class="add">+  const session = await db.session.find(token.value)</div>
+        <div class="add">+  return session?.user ?? null</div>
+        <div> }</div>
+      </div>
+      <div class="diff"><div class="f">app/login/page.tsx</div>
+        <div class="hunk">@@ -31,6 +31,7 @@ export default async function Login() {</div>
+        <div>   const user = await getSession(request)</div>
+        <div class="add">+  if (!user) redirect("/login?expired=1")</div>
+      </div>
+    </div>
+  </div>
+    </div>
+    <div class="mg-desk d2" data-desk="2">
+<!-- N1: Notes (back) -->
+  <div data-win="n1" class="win back" style="left:34px;top:50px;width:700px;height:495px">
+    <div class="notes">
+      <div class="folders"><div class="lights" style="margin:2px 0 14px 4px"><i></i><i></i><i></i></div><h6>iCloud</h6><div class="on">Notes</div><div>Work</div><div>Recipes</div><div>Travel</div></div>
+      <div class="list"><div class="on"><b>Launch checklist</b><span>9:12 AM · Ship the session fix</span></div><div><b>Standup</b><span>Yesterday · Blocked on staging</span></div><div><b>Lisbon trip</b><span>Monday · Pastéis de Belém</span></div><div><b>Gift ideas</b><span>11/20 · Headphones</span></div></div>
+      <div class="text"><h2>Launch checklist</h2>☑ Ship the session fix (#412)<br>☑ Run the full test suite<br>☐ Check staging after deploy<br>☐ Email the legal team<br>☐ Post in #launch</div>
+    </div>
+  </div>
+
+  <!-- F1: Figma -->
+  <div data-win="f1" class="win back" style="left:600px;top:43px;width:810px;height:572px">
+    <div class="figma">
+      <div class="top"><div class="lights"><i></i><i></i><i></i></div><span>▸ ◻ ✎ T</span><span class="name">Checkout – v3</span><span class="share">Share</span></div>
+      <div class="body">
+        <div class="layers"><b>Layers</b><div>▾ Checkout – Mobile</div><div>&nbsp;&nbsp;Header</div><div>&nbsp;&nbsp;Cart items</div><div>&nbsp;&nbsp;Pay button</div><div>▾ Checkout – Desktop</div><div>▸ Components</div></div>
+        <div class="canvas">
+          <div class="frame" data-name="Checkout – Mobile" style="left:34px;top:40px;width:150px;height:300px"><i class="img"></i><i></i><i style="width:60%"></i><i></i><i class="btn"></i></div>
+          <div class="frame sel" data-name="Checkout – Desktop" style="left:214px;top:40px;width:200px;height:200px"><i class="img"></i><i></i><i class="btn"></i></div>
+        </div>
+        <div class="props"><b>Design</b><div>Frame · 1440 × 900</div><div>Fill #FFFFFF</div><div>Corner radius 12</div><b>Auto layout</b><div>Gap 16 · Padding 24</div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- L1: Slack -->
+  <div data-win="l1" class="win back" style="left:70px;top:406px;width:640px;height:462px">
+    <div class="slack">
+      <div class="side"><div class="lights" style="margin:-2px 0 12px 14px"><i></i><i></i><i></i></div><h4>Northwind</h4><div># general</div><div class="on"># launch</div><div># design</div><div># random</div><h6>Direct messages</h6><div>Priya</div><div>Sam</div></div>
+      <div class="main"><div class="head"># launch</div>
+        <div class="msg"><i style="background:#e8912d"></i><div><b>Priya</b><small>9:31 AM</small><p>Session fix is merged. Deploying to staging now.</p></div></div>
+        <div class="msg"><i style="background:#2bac76"></i><div><b>Sam</b><small>9:33 AM</small><p>Did the contract email come through? Can someone check the shared inbox?</p></div></div>
+        <div class="msg"><i style="background:#1264a3"></i><div><b>Jane</b><small>9:34 AM</small><p>On it 👀</p></div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- C4: Chrome, Work, 3 tabs -->
+  <div data-win="c4" class="win chrome back" style="left:690px;top:327px;width:720px;height:550px">
+    <div class="strip"><div class="lights"><i></i><i></i><i></i></div>
+      <div class="tabs">
+        <div class="tab on"><i class="fav" style="background:#000">▲</i><span>Route Handlers – Next.js Docs</span><span class="x">✕</span></div>
+        <div class="tab"><i class="fav" style="background:#000">▲</i><span>Caching – Next.js Docs</span><span class="x">✕</span></div>
+        <div class="tab"><i class="fav" style="background:#000">▲</i><span>Deployments – Vercel</span><span class="x">✕</span></div>
+      </div><span class="plus">+</span></div>
+    <div class="bar"><svg viewBox="0 0 16 16"><path d="M10 3 5 8l5 5"/></svg><svg viewBox="0 0 16 16"><path d="m6 3 5 5-5 5"/></svg><svg viewBox="0 0 16 16"><path d="M13 8a5 5 0 1 1-1.5-3.6M13 2.5v3h-3"/></svg>
+      <div class="omni">nextjs.org<span class="dim">/docs/app/building-your-application/routing/route-handlers</span></div><span class="avatar" style="background:#1a73e8">W</span></div>
+    <div class="page" style="top:78px"><div class="docs"><div class="side"><h5>Routing</h5><div>Defining Routes</div><div>Pages and Layouts</div><div class="on">Route Handlers</div><div>Middleware</div><h5>Data Fetching</h5><div>Caching</div><div>Revalidating</div></div>
+      <article><h1>Route Handlers</h1><p>Route Handlers allow you to create custom request handlers for a given route using the Web Request and Response APIs.</p><pre>export async function GET(request: Request) {
+  const session = await getSession(request)
+  return Response.json({ user: session?.user })
+}</pre></article></div></div>
+  </div>
+
+  <!-- C3: Chrome, Acme, 2 tabs -->
+  <div data-win="c3" class="win chrome back" style="left:200px;top:107px;width:900px;height:660px">
+    <div class="strip"><div class="lights"><i></i><i></i><i></i></div>
+      <div class="tabs">
+        <div class="tab on"><i class="fav" style="background:#ea4335">M</i><span>Inbox (12) – jane@acme.com – Gmail</span><span class="x">✕</span></div>
+        <div class="tab"><i class="fav" style="background:#1a73e8">31</i><span>Calendar – Week of Nov 30</span><span class="x">✕</span></div>
+      </div><span class="plus">+</span></div>
+    <div class="bar"><svg viewBox="0 0 16 16"><path d="M10 3 5 8l5 5"/></svg><svg viewBox="0 0 16 16"><path d="m6 3 5 5-5 5"/></svg><svg viewBox="0 0 16 16"><path d="M13 8a5 5 0 1 1-1.5-3.6M13 2.5v3h-3"/></svg>
+      <div class="omni">mail.google.com<span class="dim">/mail/u/1/#inbox</span></div><span class="avatar" style="background:#188038">A</span></div>
+    <div class="page" style="top:78px"><div class="gm">
+      <div class="nav"><span class="compose">✎ Compose</span><div class="on">Inbox <span style="float:right">12</span></div><div>Starred</div><div>Snoozed</div><div>Sent</div><div>Drafts</div></div>
+      <div class="list"><div class="search">🔍 Search mail</div>
+        <div class="mail u"><span>Legal Team</span><span>Signed contract – Northwind renewal</span><span class="t">9:28 AM</span></div>
+        <div class="mail u"><span>Priya Shah</span><span>Staging is up — can you take a look?</span><span class="t">9:15 AM</span></div>
+        <div class="mail u"><span>GitHub</span><span>[shopfront/web] PR #412 approved</span><span class="t">8:52 AM</span></div>
+        <div class="mail"><span>Calendar</span><span>Invitation: Launch review, Mon Nov 30</span><span class="t">8:30 AM</span></div>
+        <div class="mail"><span>Sam Lee</span><span>Re: Q4 planning doc</span><span class="t">Nov 25</span></div>
+        <div class="mail"><span>Vercel</span><span>Deployment ready: shop-staging</span><span class="t">Nov 25</span></div>
+        <div class="mail"><span>Figma</span><span>Priya commented on Checkout – v3</span><span class="t">Nov 24</span></div>
+      </div></div></div>
+  </div>
+
+  <!-- I3: iTerm2, 3 tabs (front: where the shortcut lands) -->
+  <div data-win="i3" class="win dark iterm" style="left:420px;top:415px;width:760px;height:462px">
+    <div class="title"><div class="lights"><i></i><i></i><i></i></div><span>server — npm run dev</span></div>
+    <div class="tabs"><div class="on">server — npm run dev</div><div>logs — tail -f</div><div>db — psql</div></div>
+<pre><span class="d">~/code/shop</span> <span class="p">main</span> $ npm run dev
+&gt; shop@2.4.0 dev
+&gt; next dev -p 3000
+
+  <span class="b">▲ Next.js 15.1</span>
+  - Local:   http://localhost:3000
+ <span class="p">✓</span> Ready in 1.2s
+ GET /login <span class="p">200</span> in 38ms
+ GET /api/session <span class="p">200</span> in 12ms
+ GET /checkout <span class="p">200</span> in 41ms
+▌</pre>
+  </div>
+    </div>
+
+    <div class="menubar">
+      <svg class="apple" viewBox="0 0 14 17" aria-hidden="true"><path d="M11.6 9c0-2 1.6-3 1.7-3-1-1.4-2.4-1.6-2.9-1.6-1.2-.1-2.4.7-3 .7-.6 0-1.6-.7-2.6-.7C3.5 4.4 2.2 5.2 1.5 6.5 0 9 1.1 12.8 2.6 15c.7 1 1.5 2.1 2.6 2.1 1 0 1.4-.7 2.7-.7 1.2 0 1.6.7 2.7.6 1.1 0 1.8-1 2.5-2 .8-1.1 1.1-2.2 1.1-2.3 0 0-2.6-1-2.6-3.7zM9.6 3c.6-.7 1-1.6.9-2.6-.8 0-1.8.5-2.4 1.2-.5.6-1 1.6-.9 2.5.9.1 1.8-.4 2.4-1.1z" fill="#fff" stroke="none"/></svg><b data-menu-app>Safari</b><span data-menu-items>File Edit View History Bookmarks Window Help</span>
+      <span class="status">
+        <span class="space" data-menu-space>Desktop 1</span>
+        <svg viewBox="0 0 16 16"><rect x="1" y="4.5" width="12" height="7" rx="2"/><path d="M14.5 7v2"/><rect x="2.5" y="6" width="8" height="4" rx="1" fill="#fff" stroke="none"/></svg>
+      <svg viewBox="0 0 16 16"><path d="M1.5 6.5a9 9 0 0 1 13 0M3.8 9a5.6 5.6 0 0 1 8.4 0M6.2 11.4a2.2 2.2 0 0 1 3.6 0"/></svg>
+      <svg viewBox="0 0 16 16"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5 14 14"/></svg>
+      <svg viewBox="0 0 16 16"><rect x="1.5" y="3" width="13" height="4" rx="2"/><rect x="1.5" y="9" width="13" height="4" rx="2"/></svg>
+      <span data-menu-time>Thu Nov 26  9:41 AM</span>
+      </span>
+    </div>
+
+    <div class="mg-switcher">
+      <div class="sw-panel off" data-panel>
+        <div class="sw-search" data-search hidden><svg class="mag" viewBox="0 0 16 16" aria-hidden="true"><circle cx="6.5" cy="6.5" r="4.8"/><path d="M10.2 10.2 14.5 14.5"/></svg><span><span data-query></span><span class="caret"></span></span></div>
+        <div class="sw-cols">
+          <div class="sw-col"><div class="sw-group" data-app="figma"><div class="sw-app"><i class="sw-icon i6">F</i><span>Figma</span><span class="sw-keys"><b>f</b></span></div><div data-desk="2" data-text="figma checkout – v3" class="sw-win"><span>Checkout – v3</span><i class="sw-space" title="On another desktop">⧉</i></div></div><div class="sw-group" data-app="chrome"><div class="sw-app"><i class="sw-icon i3">G</i><span>Google Chrome</span><span class="sw-keys"><b>g</b></span></div><div class="sw-prof p2">Acme</div><div data-desk="2" data-text="google chrome inbox (12) – jane@acme.com – gmail acme mail.google.com" data-sel="inbox" class="sw-win p2 on"><i class="sw-glyph">◍</i><span>Inbox (12) – jane@acme.com – Gmail</span><i class="sw-space" title="On another desktop">⧉</i><span class="sw-keys"><b>g</b><b>a</b></span></div><div data-desk="2" data-text="google chrome calendar – week of nov 30 acme calendar.google.com" class="sw-win p2"><i class="sw-glyph">◍</i><span>Calendar – Week of Nov 30</span><i class="sw-space" title="On another desktop">⧉</i><span class="sw-keys"><b>g</b><b>b</b></span></div><div class="sw-prof p3">Personal</div><div data-desk="1" data-text="google chrome flights to lisbon personal" class="sw-win p3 on"><i class="sw-glyph">◍</i><span>Flights to Lisbon – Google Flights</span><i class="sw-space" title="On another desktop">⧉</i><span class="sw-keys"><b>g</b><b>c</b></span></div><div data-desk="1" data-text="google chrome weekend weather personal" class="sw-win p3"><i class="sw-glyph">◍</i><span>Weekend weather</span><i class="sw-space" title="On another desktop">⧉</i><span class="sw-keys"><b>g</b><b>d</b></span></div><div data-desk="1" data-text="google chrome sourdough starter personal" class="sw-win p3"><i class="sw-glyph">◍</i><span>Sourdough starter – recipe</span><i class="sw-space" title="On another desktop">⧉</i><span class="sw-keys"><b>g</b><b>e</b></span></div><div data-desk="1" data-text="google chrome watch later youtube personal" class="sw-win p3"><i class="sw-glyph">◍</i><span>Watch later – YouTube</span><i class="sw-space" title="On another desktop">⧉</i><span class="sw-keys"><b>g</b><b>f</b></span></div><div class="sw-prof p1">Work</div><div data-desk="1" data-text="google chrome pull request #412 shopfront/web work github.com" class="sw-win p1 on"><i class="sw-glyph">◍</i><span>Pull request #412 · shopfront/web</span><i class="sw-space" title="On another desktop">⧉</i><span class="sw-keys"><b>g</b><b>g</b></span></div><div data-desk="1" data-text="google chrome actions shopfront/web work" class="sw-win p1"><i class="sw-glyph">◍</i><span>Actions · shopfront/web</span><i class="sw-space" title="On another desktop">⧉</i><span class="sw-keys"><b>g</b><b>h</b></span></div><div data-desk="1" data-text="google chrome staging dashboard work" class="sw-win p1"><i class="sw-glyph">◍</i><span>Staging dashboard</span><i class="sw-space" title="On another desktop">⧉</i><span class="sw-keys"><b>g</b><b>i</b></span></div><div class="sw-div"></div><div data-desk="2" data-text="google chrome route handlers next.js docs work nextjs.org" class="sw-win p1 on"><i class="sw-glyph">◍</i><span>Route Handlers – Next.js Docs</span><i class="sw-space" title="On another desktop">⧉</i><span class="sw-keys"><b>g</b><b>j</b></span></div><div data-desk="2" data-text="google chrome caching next.js docs work" class="sw-win p1"><i class="sw-glyph">◍</i><span>Caching – Next.js Docs</span><i class="sw-space" title="On another desktop">⧉</i><span class="sw-keys"><b>g</b><b>k</b></span></div><div data-desk="2" data-text="google chrome deployments vercel work" class="sw-win p1"><i class="sw-glyph">◍</i><span>Deployments – Vercel</span><i class="sw-space" title="On another desktop">⧉</i><span class="sw-keys"><b>g</b><b>l</b></span></div></div></div>
+          <div class="sw-col"><div class="sw-group" data-app="iterm"><div class="sw-app"><i class="sw-icon i2">&gt;_</i><span>iTerm2</span><span class="sw-keys"><b>i</b></span></div><div data-desk="1" data-text="iterm2 zsh ~/code/shop" class="sw-win on"><i class="sw-glyph">&gt;_</i><span>zsh – ~/code/shop</span><i class="sw-space" title="On another desktop">⧉</i><span class="sw-keys"><b>i</b><b>a</b></span></div><div data-desk="1" data-text="iterm2 vim session.ts" class="sw-win"><i class="sw-glyph">&gt;_</i><span>vim – session.ts</span><i class="sw-space" title="On another desktop">⧉</i><span class="sw-keys"><b>i</b><b>b</b></span></div><div class="sw-div"></div><div data-desk="1" data-text="iterm2 tests npm test" data-sel="tests" class="sw-win on"><i class="sw-glyph">&gt;_</i><span>tests – npm test</span><i class="sw-space" title="On another desktop">⧉</i><span class="sw-keys"><b>i</b><b>c</b></span></div><div data-desk="1" data-text="iterm2 git log" class="sw-win"><i class="sw-glyph">&gt;_</i><span>git – log</span><i class="sw-space" title="On another desktop">⧉</i><span class="sw-keys"><b>i</b><b>d</b></span></div><div data-desk="1" data-text="iterm2 htop" class="sw-win"><i class="sw-glyph">&gt;_</i><span>htop</span><i class="sw-space" title="On another desktop">⧉</i><span class="sw-keys"><b>i</b><b>e</b></span></div><div class="sw-div"></div><div data-desk="2" data-text="iterm2 server npm run dev" data-sel="server" class="sw-win on"><i class="sw-glyph">&gt;_</i><span>server – npm run dev</span><i class="sw-space" title="On another desktop">⧉</i><span class="sw-keys"><b>i</b><b>f</b></span></div><div data-desk="2" data-text="iterm2 logs tail -f" class="sw-win"><i class="sw-glyph">&gt;_</i><span>logs – tail -f</span><i class="sw-space" title="On another desktop">⧉</i><span class="sw-keys"><b>i</b><b>g</b></span></div><div data-desk="2" data-text="iterm2 db psql" class="sw-win"><i class="sw-glyph">&gt;_</i><span>db – psql</span><i class="sw-space" title="On another desktop">⧉</i><span class="sw-keys"><b>i</b><b>h</b></span></div></div><div class="sw-group" data-app="music"><div class="sw-app"><i class="sw-icon i6">♪</i><span>Music</span><span class="sw-keys"><b>m</b></span></div><div data-desk="1" data-text="music" class="sw-win"><span>Music</span><i class="sw-space" title="On another desktop">⧉</i></div></div></div>
+          <div class="sw-col"><div class="sw-group" data-app="notes"><div class="sw-app"><i class="sw-icon i3">N</i><span>Notes</span><span class="sw-keys"><b>n</b></span></div><div data-desk="2" data-text="notes" class="sw-win"><span>Notes</span><i class="sw-space" title="On another desktop">⧉</i></div></div><div class="sw-group" data-app="safari"><div class="sw-app"><i class="sw-icon i8">✦</i><span>Safari</span><span class="sw-keys"><b>s</b></span></div><div data-desk="1" data-text="safari swiftui apple developer documentation developer.apple.com" class="sw-win on"><i class="sw-glyph">◍</i><span>SwiftUI | Apple Developer Documentation</span><i class="sw-space" title="On another desktop">⧉</i><span class="sw-keys"><b>s</b><b>a</b></span></div><div data-desk="1" data-text="safari swift forums" class="sw-win"><i class="sw-glyph">◍</i><span>Swift Forums</span><i class="sw-space" title="On another desktop">⧉</i><span class="sw-keys"><b>s</b><b>b</b></span></div><div class="sw-div"></div><div data-desk="1" data-text="safari hacker news news.ycombinator.com" data-sel="hn" class="sw-win on"><i class="sw-glyph">◍</i><span>Hacker News</span><i class="sw-space" title="On another desktop">⧉</i><span class="sw-keys"><b>s</b><b>c</b></span></div><div data-desk="1" data-text="safari the verge" class="sw-win"><i class="sw-glyph">◍</i><span>The Verge</span><i class="sw-space" title="On another desktop">⧉</i><span class="sw-keys"><b>s</b><b>d</b></span></div><div data-desk="1" data-text="safari product hunt" class="sw-win"><i class="sw-glyph">◍</i><span>Product Hunt</span><i class="sw-space" title="On another desktop">⧉</i><span class="sw-keys"><b>s</b><b>e</b></span></div><div data-desk="1" data-text="safari lobsters" class="sw-win"><i class="sw-glyph">◍</i><span>Lobsters</span><i class="sw-space" title="On another desktop">⧉</i><span class="sw-keys"><b>s</b><b>f</b></span></div></div><div class="sw-group" data-app="slack"><div class="sw-app"><i class="sw-icon i4">S</i><span>Slack</span><span class="sw-keys"><b>l</b></span></div><div data-desk="2" data-text="slack #launch northwind" class="sw-win"><span>#launch – Northwind</span><i class="sw-space" title="On another desktop">⧉</i></div></div></div>
+        </div>
+        <div class="sw-hint" data-hint>Press a shortcut · / search · arrow keys or mouse to choose, ↩ to switch · esc close · ⌘, settings</div>
+      </div>
+    </div>
+
+    <div class="mg-keys" aria-hidden="true" data-keys></div>
+  </div>
+</div>
+</div>
+<div class="mbp-hinge" aria-hidden="true"></div>
+<div class="mbp-base" aria-hidden="true"></div>
+<div class="mbp-ground" aria-hidden="true"></div>
+</div>
+<div class="mega-dots" role="group" aria-label="Parts of the animation">
+  <button type="button" data-part="pick" aria-label="Pick a window"><span></span></button>
+  <button type="button" data-part="search" aria-label="Search"><span></span></button>
+  <button type="button" data-part="back" aria-label="Go back"><span></span></button>
+</div>
+<div class="mega-copy" data-mega-copy>
+  <div data-copy="pick" class="on">
+    <h2>Press <kbd data-label="option">⌥</kbd> <kbd>Tab</kbd>. Pick the window.</h2>
+    <p class="lede">Window Switcher shows every window on every desktop in one list, each with a key. The window you were last using is already selected.</p>
+  </div>
+  <div data-copy="search">
+    <h2>Find any window by searching.</h2>
+    <p class="lede">Press <kbd>/</kbd> and type a search term. Handy when you have several Chrome profiles open: <code>acme</code> finds the Acme profile's tabs.</p>
+  </div>
+  <div data-copy="back">
+    <h2>Go back with <kbd data-label="option">⌥</kbd> <kbd>Tab</kbd>, then <kbd>↩</kbd>.</h2>
+    <p class="lede">Window Switcher opens with the window or tab you were last in already selected, so <kbd>↩</kbd> takes you back to it, on whatever desktop it's on.</p>
+  </div>
+</div>
+
+
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <div class="foot-brand">
+      <a class="brand" href="../">
+        <img src="../images/icon.png" alt="" width="28" height="28">
+        <span>Window Switcher</span>
+      </a>
+      <p>A free, keyboard-first window switcher for the Mac. Every window on every desktop, one or two keys away.</p>
+    </div>
+    <div class="foot-cols">
+      <div>
+        <h4>Window Switcher</h4>
+        <a href="../#why">Why it exists</a>
+        <a href="https://github.com/parleer/window-switcher/releases">Release notes</a>
+        <a href="../#get">Download</a>
+      </div>
+    </div>
+  </div>
+  <div class="foot-fine">
+    <p>Made by <a href="https://flyinghippo.com">Flying Hippo</a>. Free for macOS 13 Ventura or later, on Apple silicon and Intel. Signed and notarized by Apple. Not affiliated with Apple or Google; macOS and Chrome are their trademarks.</p>
+  </div>
+</footer>
+
+
+<script src="../download.js"></script>
+<script src="../site.js"></script>
+<script src="../mega.js"></script>
+</body>
+</html>
